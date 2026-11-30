@@ -184,7 +184,7 @@ def load_sector_panel(start: str, end: str):
     membership = MembershipTable(intervals)
     sector = intervals[intervals["sector"].isin(SECTORS_TECH_FINANCE_HEALTH)]
     tickers = sorted(set(sector["yahoo_ticker"].astype(str)))
-    cache = ROOT / "data" / "cache" / f"sector_panel_{start}_{end}.pkl"
+    cache = ROOT / "data" / "cache" / f"sector_panel_ohlcv_{start}_{end}.pkl"
     skipped: list[str] = []
     if cache.exists():
         cached = pd.read_pickle(cache)

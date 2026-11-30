@@ -79,6 +79,192 @@ class BuyAndHold:
         return pd.Series({self.ticker: 1.0})
 
 
+DESK_HOLD_GRID = (10, 20, 40)
+
+
+def select_desk_hold_days(panel: PricePanel, tickers: Sequence[str], is_member, trade_end, grid: Sequence[int] = DESK_HOLD_GRID):
+    """Pick the time stop using only prices through ``trade_end``.
+
+    The score is the training Sharpe. The holdout must not be in ``panel``
+    or must be after ``trade_end``, because the panel is sliced before the run.
+    """
+    from .engine import BacktestConfig, run_backtest
+
+    end = pd.Timestamp(trade_end)
+    sliced = panel.through(end)
+    signals = precompute_desk_signals(sliced, tickers)
+    best_n = int(grid[0])
+    best_score = float("-inf")
+    rows = []
+    for hold_days in grid:
+        strategy = MembershipConstrained(
+            DeskSignalStrategy(tickers, hold_days=int(hold_days), signals=signals),
+            is_member,
+            name=f"desk_{hold_days}",
+        )
+        try:
+            result = run_backtest(
+                sliced,
+                strategy,
+                BacktestConfig(rebalance="daily", commission_bps=1.0, slippage_bps=5.0),
+            )
+            score = float(result.metrics["sharpe"])
+        except ValueError:
+            score = float("nan")
+        rows.append({"hold_days": int(hold_days), "train_sharpe": score, "train_end": str(end.date())})
+        if score == score and score > best_score:
+            best_score = score
+            best_n = int(hold_days)
+    return best_n, rows
+
+
+class DeskSignalStrategy:
+    """Long-only breakout from a published description that included no backtest.
+
+    Source: an X post by RohOnChain on 3 Nov 2026. The post did not report a test.
+    Rules used here, on daily bars only:
+
+    - Enter when the close is above the prior 20 sessions' high, volume is at
+      least 1.5 times the prior 20-session average, and RSI(14) is above 50.
+    - Do not enter when ATR(14) is in the top 10 percent of its last 100 values.
+    - Exit when the close is below the prior 20 sessions' low and RSI(14) is
+      below 50, or when the position has been held for ``hold_days`` sessions.
+    - ``hold_days`` is a parameter. Callers must choose it on training data
+      only. The default of 20 is the middle of the grid (10, 20, 40), not a
+      result.
+
+    Signals use the decision close. The backtest fills them at the next open.
+    """
+
+    warmup = 120
+
+    def __init__(
+        self,
+        tickers: Sequence[str],
+        hold_days: int = 20,
+        name: str = "desk_signal",
+        signals: Optional[Mapping[str, pd.DataFrame]] = None,
+    ):
+        if hold_days < 1:
+            raise ValueError("hold_days must be positive")
+        self.tickers = list(dict.fromkeys(tickers))
+        self.hold_days = int(hold_days)
+        self.name = name
+        self.signals = signals
+        self.params = {
+            "hold_days": self.hold_days,
+            "source": "RohOnChain X post, 3 Nov 2026; no backtest was published with the post",
+        }
+        self._entry_at: dict[str, pd.Timestamp] = {}
+
+    def target_weights(self, as_of: pd.Timestamp, history: PricePanel) -> pd.Series:
+        stamp = pd.Timestamp(as_of).normalize()
+        held: list[str] = []
+        for ticker in self.tickers:
+            if ticker not in history.closes.columns:
+                continue
+            state = _lookup_desk_state(self.signals, history, ticker, stamp)
+            if state is None:
+                continue
+            entered = self._entry_at.get(ticker)
+            if entered is not None:
+                age = int(history.index.searchsorted(stamp)) - int(history.index.searchsorted(pd.Timestamp(entered)))
+                if state["exit"] or age >= self.hold_days:
+                    self._entry_at.pop(ticker, None)
+                else:
+                    held.append(ticker)
+            elif state["entry"] and not state["atr_blocked"]:
+                self._entry_at[ticker] = stamp
+                held.append(ticker)
+        if not held:
+            return pd.Series(dtype=float)
+        return pd.Series(1.0 / len(held), index=held)
+
+
+def desk_flags(high: pd.Series, low: pd.Series, close: pd.Series, volume: pd.Series) -> pd.DataFrame:
+    """Causal entry, exit, and volatility-block flags. Each row uses only earlier bars."""
+    prior_high = high.shift(1).rolling(20).max()
+    prior_low = low.shift(1).rolling(20).min()
+    avg_volume = volume.shift(1).rolling(20).mean()
+    rsi = _rsi(close, 14)
+    atr = _atr(high, low, close, 14)
+    atr_rank = atr.rolling(100).rank(pct=True)
+    return pd.DataFrame(
+        {
+            "entry": (close > prior_high) & (volume >= 1.5 * avg_volume) & (rsi > 50),
+            "exit": (close < prior_low) & (rsi < 50),
+            "atr_blocked": atr_rank >= 0.90,
+        },
+        index=close.index,
+    )
+
+
+def precompute_desk_signals(panel: PricePanel, tickers: Sequence[str]) -> dict[str, pd.DataFrame]:
+    signals = {}
+    for ticker in tickers:
+        if ticker not in panel.closes.columns:
+            continue
+        signals[ticker] = desk_flags(
+            panel.highs[ticker],
+            panel.lows[ticker],
+            panel.closes[ticker],
+            panel.volumes[ticker],
+        )
+    return signals
+
+
+def _lookup_desk_state(signals, history: PricePanel, ticker: str, stamp: pd.Timestamp) -> Optional[dict]:
+    if signals is not None and ticker in signals:
+        frame = signals[ticker]
+        if stamp not in frame.index:
+            return None
+        row = frame.loc[stamp]
+    else:
+        flags = desk_flags(
+            history.highs[ticker].iloc[-130:],
+            history.lows[ticker].iloc[-130:],
+            history.closes[ticker].iloc[-130:],
+            history.volumes[ticker].iloc[-130:],
+        )
+        if flags.empty:
+            return None
+        row = flags.iloc[-1]
+    if row[["entry", "exit", "atr_blocked"]].isna().any():
+        return None
+    return {
+        "entry": bool(row["entry"]),
+        "exit": bool(row["exit"]),
+        "atr_blocked": bool(row["atr_blocked"]),
+    }
+
+
+def _desk_state(history: PricePanel, ticker: str) -> Optional[dict]:
+    """Last-bar flags. Kept for tests; the study uses precomputed signals."""
+    if len(history.closes) == 0:
+        return None
+    return _lookup_desk_state(None, history, ticker, pd.Timestamp(history.index[-1]))
+
+
+def _rsi(close: pd.Series, window: int) -> pd.Series:
+    delta = close.diff()
+    gain = delta.clip(lower=0).rolling(window).mean()
+    loss = (-delta.clip(upper=0)).rolling(window).mean()
+    relative = gain / loss.replace(0, np.nan)
+    rsi = 100 - (100 / (1 + relative))
+    rsi = rsi.mask((loss == 0) & (gain > 0), 100.0)
+    rsi = rsi.mask((loss == 0) & (gain == 0), 50.0)
+    return rsi
+
+
+def _atr(high: pd.Series, low: pd.Series, close: pd.Series, window: int) -> pd.Series:
+    previous = close.shift(1)
+    true_range = pd.concat(
+        [(high - low), (high - previous).abs(), (low - previous).abs()],
+        axis=1,
+    ).max(axis=1)
+    return true_range.rolling(window).mean()
+
+
 class ScoreBookStrategy:
     """Hold the top names from a precomputed score known on or before the close.
 

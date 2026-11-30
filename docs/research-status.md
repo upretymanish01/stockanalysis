@@ -230,6 +230,26 @@ A monthly top-20 book built from the out-of-fold ridge scores, costs on, from 20
 
 The 21-day price-only ridge book beat SPY on CAGR and lost to XLK. Adding fundamentals lowered the CAGR. Every one of these ridge books lost money in the untouched holdout (about -15% to -25%). That is the result that matters for a claim of an edge, and it is not an edge. Precision never approached 90%. Logistic probabilities on the holdout were higher than the base rate at 21 and 63 days (71% on 77 picks; 74% on 62 picks) and the picks overlap, so those percentages are not 77 or 62 independent trials.
 
+## Desk signal (RohOnChain, 3 Nov 2026)
+
+The rule was published in an X post and came with no backtest. Implemented on daily bars:
+
+- Enter when the close is above the prior 20-session high, volume is at least 1.5 times the prior 20-session average, and RSI(14) is above 50.
+- Do not enter when ATR(14) is in the top 10 percent of its last 100 values.
+- Exit when the close is below the prior 20-session low and RSI(14) is below 50, or after N sessions.
+- N was chosen from {10, 20, 40} by Sharpe on data through **2026-05-22**, the session before the holdout. Training Sharpes were 0.556, 0.889, and 0.889. **N = 40** was the maximum, ahead of 20 by a negligible margin. The holdout was not used for that choice.
+
+Same sector subset, point-in-time membership, 1 bp commission, 5 bp slippage. Each book starts in cash at the holdout, so this is not a continuation of the earlier equity curve. Momentum stays monthly. The desk rule is daily.
+
+| strategy | window | total return | Sharpe | max DD | costs |
+| --- | --- | ---: | ---: | ---: | ---: |
+| desk signal, N=40 | 2026-05-26 to 2026-11-20 | -11.5% | -1.18 | -15.1% | $971 |
+| momentum top 20 | 2026-05-29 to 2026-11-20 | -22.8% | -0.49 | -35.5% | $246 |
+| SPY | 2026-05-26 to 2026-11-20 | -7.7% | -0.97 | -11.5% | $60 |
+| XLK | 2026-05-26 to 2026-11-20 | -19.8% | -1.12 | -26.2% | $60 |
+
+The desk book lost money and lost to SPY. It lost less than XLK and the momentum book in this one down window. That is not evidence of an edge.
+
 ## Not done
 
 - Scheduled retraining, a promotion gate, and rollback of a model artifact.
