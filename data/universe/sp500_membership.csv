@@ -1,0 +1,886 @@
+ticker,yahoo_ticker,name,sector,cik,start,end,start_known,source,fetched_on
+A,A,Agilent Technologies,Health Care,0001090872,2000-06-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AA,AA,,,,,2016-10-31,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AAL,AAL,,,,2015-03-23,2024-09-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AAP,AAP,,,,2015-07-08,2023-08-24,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AAPL,AAPL,Apple Inc.,Information Technology,0000320193,1982-11-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ABBV,ABBV,AbbVie,Health Care,0001551152,2013-01-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ABK,ABK,,,,2000-12-05,2008-06-09,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ABMD,ABMD,,,,2018-05-31,2022-12-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ABNB,ABNB,Airbnb,Consumer Discretionary,0001559720,2023-09-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ABS,ABS,,,,,2006-06-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ABT,ABT,Abbott Laboratories,Health Care,0000001800,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ACAS,ACAS,,,,,2009-03-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ACE,ACE,,,,,2016-01-18,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ACGL,ACGL,Arch Capital Group,Financials,0000947484,2022-11-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ACN,ACN,Accenture,Information Technology,0001467373,2011-07-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ADBE,ADBE,Adobe Inc.,Information Technology,0000796343,1997-05-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ADCT,ADCT,,,,,2007-07-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ADI,ADI,Analog Devices,Information Technology,0000006281,1999-10-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ADM,ADM,Archer Daniels Midland,Consumer Staples,0000007084,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ADP,ADP,Automatic Data Processing,Industrials,0000008670,1981-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ADS,ADS,,,,2013-12-23,2020-06-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ADSK,ADSK,Autodesk,Information Technology,0000769397,1989-12-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ADT,ADT,,,,2012-10-01,2016-05-02,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AEE,AEE,Ameren,Utilities,0001002910,1991-09-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AEP,AEP,American Electric Power,Utilities,0000004904,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AES,AES,AES Corporation,Utilities,0000874761,1998-10-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AET,AET,,,,,2018-12-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AFL,AFL,Aflac,Financials,0000004977,1999-05-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AGN,AGN,,,,,2015-03-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AIG,AIG,American International Group,Financials,0000005272,1980-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AIV,AIV,,,,,2020-12-20,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AIZ,AIZ,Assurant,Financials,0001267238,2007-04-10,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AJG,AJG,Arthur J. Gallagher & Co.,Financials,0000354190,2016-05-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AKAM,AKAM,Akamai Technologies,Information Technology,0001086222,2007-07-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AKS,AKS,,,,2008-07-01,2011-12-15,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ALB,ALB,Albemarle Corporation,Materials,0000915913,2016-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ALGN,ALGN,Align Technology,Health Care,0001097149,2017-06-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ALK,ALK,,,,2016-05-13,2023-12-17,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ALL,ALL,Allstate,Financials,0000899051,1995-07-13,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ALLE,ALLE,Allegion,Industrials,0001579241,2013-12-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ALTR,ALTR,,,,,2015-12-28,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ALXN,ALXN,,,,2012-05-21,2021-07-20,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMAT,AMAT,Applied Materials,Information Technology,0000006951,1995-03-16,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMCR,AMCR,Amcor,Materials,0001748790,2019-06-11,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMD,AMD,Advanced Micro Devices,Information Technology,0000002488,,2013-09-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMD,AMD,Advanced Micro Devices,Information Technology,0000002488,2017-03-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AME,AME,Ametek,Industrials,0001037868,2013-09-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMG,AMG,,,,2014-07-01,2019-12-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMGN,AMGN,Amgen,Health Care,0000318154,1992-01-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMP,AMP,Ameriprise Financial,Financials,0000820027,2005-10-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMT,AMT,American Tower,Real Estate,0001053507,2007-11-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMTM,AMTM,,,,2024-09-30,2024-12-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AMZN,AMZN,Amazon,Consumer Discretionary,0001018724,2005-11-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AN,AN,,,,,1998-12-10,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ANDV,ANDV,,,,,2018-09-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ANET,ANET,Arista Networks,Information Technology,0001596532,2018-08-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ANF,ANF,,,,,2013-12-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ANR,ANR,,,,2011-06-01,2012-10-01,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ANSS,ANSS,,,,2017-06-19,2025-07-17,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AON,AON,Aon plc,Financials,0000315293,1996-04-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AOS,AOS,A. O. Smith,Industrials,0000091142,2017-07-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+APA,APA,APA Corporation,Energy,0001841666,1997-07-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+APC,APC,,,,,2019-08-08,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+APD,APD,Air Products,Materials,0000002969,1985-04-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+APH,APH,Amphenol,Information Technology,0000820313,2008-09-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+APO,APO,Apollo Global Management,Financials,0001858681,2024-12-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+APOL,APOL,,,,,2013-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+APP,APP,AppLovin,Communication Services,0001751008,2025-09-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+APTV,APTV,Aptiv,Consumer Discretionary,0001521332,2012-12-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ARE,ARE,Alexandria Real Estate Equities,Real Estate,0001035443,2017-03-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ARES,ARES,Ares Management,Financials,0001176948,2025-12-11,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ARG,ARG,,,,2009-09-28,2016-05-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ARNC,ARNC,,,,2016-11-01,2020-03-31,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ATI,ATI,,,,,2015-07-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ATO,ATO,Atmos Energy,Utilities,0000731802,2019-02-15,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ATVI,ATVI,,,,2015-08-28,2023-10-17,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AV,AV,,,,,2007-10-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AVB,AVB,,,,2007-01-10,2026-08-17,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AVGO,AVGO,Broadcom,Information Technology,0001730168,2014-05-08,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AVP,AVP,,,,,2015-03-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AVY,AVY,Avery Dennison,Materials,0000008818,1987-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AWK,AWK,American Water Works,Utilities,0001410636,2016-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AXON,AXON,Axon Enterprise,Industrials,0001069183,2023-05-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AXP,AXP,American Express,Financials,0000004962,1976-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AYE,AYE,,,,,1976-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AYE,AYE,,,,2000-12-05,2011-02-24,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AYI,AYI,,,,2016-05-03,2018-06-17,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+AZO,AZO,AutoZone,Consumer Discretionary,0000866787,1997-01-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BA,BA,Boeing,Industrials,0000012927,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BAC,BAC,Bank of America,Financials,0000070858,1976-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BALL,BALL,Ball Corporation,Materials,0000009389,1984-10-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BAX,BAX,Baxter International,Health Care,0000010456,1972-09-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BBBY,BBBY,,,,,2017-07-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BBWI,BBWI,,,,,2024-09-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BBY,BBY,Best Buy,Consumer Discretionary,0000764478,1999-06-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BC,BC,,,,,2008-06-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BCR,BCR,,,,,2018-01-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BDX,BDX,Becton Dickinson,Health Care,0000010795,1972-09-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BE,BE,Bloom Energy,Industrials,0001664703,2026-09-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BEAM,BEAM,,,,,2014-04-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BEN,BEN,Franklin Resources,Financials,0000038777,1998-04-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BF.B,BF-B,Brown–Forman,Consumer Staples,0000014693,1982-10-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BG,BG,Bunge Global,Consumer Staples,0001996862,2023-03-15,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BHF,BHF,,,,2017-08-08,2019-04-01,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BHI,BHI,,,,,2017-07-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BIG,BIG,,,,,2013-02-14,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BIIB,BIIB,Biogen,Health Care,0000875045,2003-11-13,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BIO,BIO,,,,2020-06-22,2024-09-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BJS,BJS,,,,,2010-04-28,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BKNG,BKNG,Booking Holdings,Consumer Discretionary,0001075531,2009-11-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BKR,BKR,Baker Hughes,Energy,0001701605,2017-07-07,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BLDR,BLDR,,,,2023-12-18,2026-09-20,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BLK,BLK,BlackRock,Financials,0002012383,2011-04-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BMC,BMC,,,,,2013-09-09,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BMS,BMS,,,,,2014-12-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BMS,BMS,,,,2019-06-07,2019-06-10,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BMY,BMY,Bristol Myers Squibb,Health Care,0000014272,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BNY,BNY,BNY Mellon,Financials,0001390777,1995-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BR,BR,Broadridge Financial Solutions,Industrials,0001383312,2018-06-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BRCM,BRCM,,,,,2016-01-31,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BRK.B,BRK-B,Berkshire Hathaway,Financials,0001067983,2010-02-16,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BRO,BRO,Brown & Brown,Financials,0000079282,2021-09-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BS,BS,,,,,2000-12-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BSX,BSX,Boston Scientific,Health Care,0000885725,1995-02-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BTU,BTU,,,,,2014-09-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BWA,BWA,,,,2011-12-16,2025-03-23,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BX,BX,Blackstone Inc.,Financials,0001393818,2023-09-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BXLT,BXLT,,,,2015-07-01,2016-06-02,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+BXP,BXP,"BXP, Inc.",Real Estate,0001037540,2006-04-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+C,C,Citigroup,Financials,0000831001,1988-05-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CA,CA,,,,,2018-11-05,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CAG,CAG,,,,,2026-06-29,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CAH,CAH,Cardinal Health,Health Care,0000721371,1997-05-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CAM,CAM,,,,,2016-04-03,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CARR,CARR,Carrier Global,Industrials,0001783180,2020-04-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CASY,CASY,Casey's,Consumer Staples,0000726958,2026-04-09,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CAT,CAT,Caterpillar Inc.,Industrials,0000018230,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CB,CB,Chubb Limited,Financials,0000896159,2010-07-14,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CBE,CBE,,,,,2009-09-27,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CBE,CBE,,,,2011-11-18,2012-12-02,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CBOE,CBOE,Cboe Global Markets,Financials,0001374310,2017-03-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CBRE,CBRE,CBRE Group,Real Estate,0001138118,2006-11-10,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CCE,CCE,,,,,2016-05-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CCI,CCI,Crown Castle,Real Estate,0001051470,2012-03-13,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CCK,CCK,,,,,2000-12-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CCL,CCL,Carnival Corporation,Consumer Discretionary,0000815097,1998-12-11,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CDNS,CDNS,Cadence Design Systems,Information Technology,0000813672,2017-09-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CDW,CDW,CDW Corporation,Information Technology,0001402057,2019-09-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CE,CE,,,,2018-12-24,2025-03-23,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CEG,CEG,Constellation Energy,Utilities,0001868275,,2012-03-12,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CEG,CEG,Constellation Energy,Utilities,0001868275,2022-02-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CELG,CELG,,,,,2019-11-20,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CEPH,CEPH,,,,,2011-10-13,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CERN,CERN,,,,2010-04-29,2022-06-07,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CF,CF,CF Industries,Materials,0001324404,2008-08-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CFC,CFC,,,,,2008-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CFG,CFG,Citizens Financial Group,Financials,0000759944,2016-02-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CFN,CFN,,,,,2015-03-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CHD,CHD,Church & Dwight,Consumer Staples,0000313927,2015-12-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CHK,CHK,,,,,2018-03-18,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CHRW,CHRW,C.H. Robinson,Industrials,0001043277,2007-03-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CHTR,CHTR,Charter Communications,Communication Services,0001091667,2016-09-08,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CI,CI,Cigna,Health Care,0001739940,1976-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CIEN,CIEN,Ciena,Information Technology,0000936395,,2009-12-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CIEN,CIEN,Ciena,Information Technology,0000936395,2026-02-09,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CINF,CINF,Cincinnati Financial,Financials,0000020286,1997-12-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CL,CL,Colgate-Palmolive,Consumer Staples,0000021665,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CLF,CLF,,,,2009-12-18,2014-04-01,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CLX,CLX,Clorox,Consumer Staples,0000021076,1969-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CMA,CMA,,,,,2024-06-23,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CMCSA,CMCSA,Comcast,Communication Services,0001166691,2002-11-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CMCSK,CMCSK,,,,2015-09-18,2015-12-14,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CME,CME,CME Group,Financials,0001156375,2006-08-11,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CMG,CMG,Chipotle Mexican Grill,Consumer Discretionary,0001058090,2011-04-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CMI,CMI,Cummins,Industrials,0000026172,1965-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CMS,CMS,CMS Energy,Utilities,0000811156,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CNC,CNC,Centene Corporation,Health Care,0001071739,2016-03-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CNP,CNP,CenterPoint Energy,Utilities,0001130310,1985-07-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CNX,CNX,,,,,2016-03-03,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COF,COF,Capital One,Financials,0000927628,1998-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COHR,COHR,Coherent Corp.,Information Technology,0000820318,2026-03-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COIN,COIN,Coinbase,Financials,0001679788,2025-05-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COL,COL,,,,,2018-12-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COO,COO,Cooper Companies (The),Health Care,0000711404,2016-09-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COP,COP,ConocoPhillips,Energy,0001163165,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COR,COR,Cencora,Health Care,0001140859,2001-08-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COST,COST,Costco,Consumer Staples,0000909832,1993-10-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COTY,COTY,,,,2016-09-30,2020-09-20,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COV,COV,,,,,2009-06-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+COV,COV,,,,2011-02-28,2015-01-26,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CPAY,CPAY,Corpay,Financials,0001175454,2018-06-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CPB,CPB,,,,,2026-06-21,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CPGX,CPGX,,,,2015-07-02,2016-07-04,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CPRI,CPRI,,,,,2020-05-11,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CPRT,CPRT,Copart,Industrials,0000900075,2018-07-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CPT,CPT,Camden Property Trust,Real Estate,0000906345,2022-04-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CPWR,CPWR,,,,1998-12-11,2011-12-30,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CRH,CRH,CRH plc,Materials,0000849395,2025-12-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CRL,CRL,Charles River Laboratories,Health Care,0001100682,2021-05-14,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CRM,CRM,Salesforce,Information Technology,0001108524,2008-09-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CRWD,CRWD,CrowdStrike,Information Technology,0001535527,2024-06-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CSC,CSC,,,,,2015-11-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CSCO,CSCO,Cisco,Information Technology,0000858877,1993-12-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CSGP,CSGP,CoStar Group,Real Estate,0001057352,2022-09-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CSRA,CSRA,,,,2015-12-01,2018-04-03,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CSX,CSX,CSX Corporation,Industrials,0000277948,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CTAS,CTAS,Cintas,Industrials,0000723254,2001-03-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CTLT,CTLT,,,,2020-09-21,2024-12-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CTRA,CTRA,,,,,2026-05-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CTSH,CTSH,Cognizant,Information Technology,0001058290,2006-11-17,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CTVA,CTVA,,,,2019-06-03,2026-10-05,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CTX,CTX,,,,,2009-08-18,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CTXS,CTXS,,,,,2022-10-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CVC,CVC,,,,2010-12-17,2016-06-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CVG,CVG,,,,2000-06-12,2009-12-17,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CVH,CVH,,,,,2013-05-07,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CVNA,CVNA,Carvana,Consumer Discretionary,0001690820,2025-12-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CVS,CVS,CVS Health,Health Care,0000064803,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CVX,CVX,Chevron Corporation,Energy,0000093410,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CXO,CXO,,,,2016-02-22,2021-01-20,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+CZR,CZR,,,,2021-03-22,2025-09-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+D,D,Dominion Energy,Utilities,0000715957,2016-11-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DAL,DAL,Delta Air Lines,Industrials,0000027904,2013-09-10,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DASH,DASH,DoorDash,Consumer Discretionary,0001792789,2025-03-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DAY,DAY,,,,,2026-02-08,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DD,DD,DuPont,Industrials,0001666700,,2017-08-31,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DD,DD,DuPont,Industrials,0001666700,2019-06-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DDOG,DDOG,Datadog,Information Technology,0001561550,2025-07-09,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DE,DE,Deere & Company,Industrials,0000315189,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DECK,DECK,Deckers Brands,Consumer Discretionary,0000910521,2024-03-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DELL,DELL,Dell Technologies,Information Technology,0001571996,,2013-10-28,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DELL,DELL,Dell Technologies,Information Technology,0001571996,2024-09-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DF,DF,,,,,2013-05-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DFS,DFS,,,,2007-07-02,2025-05-18,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DG,DG,Dollar General,Consumer Staples,0000029534,2012-12-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DGX,DGX,Quest Diagnostics,Health Care,0001022079,2002-12-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DHI,DHI,D. R. Horton,Consumer Discretionary,0000882184,2005-06-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DHR,DHR,Danaher Corporation,Health Care,0000313616,1998-11-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DIS,DIS,Walt Disney Company (The),Communication Services,0001744489,1976-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DISCA,DISCA,,,,,2022-04-10,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DISCK,DISCK,,,,2014-08-06,2022-04-10,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DISH,DISH,,,,2017-03-13,2023-06-19,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DJ,DJ,,,,,2007-12-12,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DLR,DLR,Digital Realty,Real Estate,0001297996,2016-05-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DLTR,DLTR,Dollar Tree,Consumer Staples,0000935703,2011-12-16,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DNB,DNB,,,,,2017-04-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DNR,DNR,,,,,2015-03-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DO,DO,,,,,2016-09-29,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DOC,DOC,Healthpeak Properties,Real Estate,0000765880,2008-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DOV,DOV,Dover Corporation,Industrials,0000029905,1985-10-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DOW,DOW,Dow Inc.,Materials,0001751788,,2017-08-31,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DOW,DOW,Dow Inc.,Materials,0001751788,2019-04-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DPS,DPS,,,,,2018-07-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DPZ,DPZ,Domino's,Consumer Discretionary,0001286681,2020-05-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DRE,DRE,,,,2017-07-26,2022-10-02,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DRI,DRI,Darden Restaurants,Consumer Discretionary,0000940944,1995-05-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DTE,DTE,DTE Energy,Utilities,0000936340,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DTV,DTV,,,,,2015-07-28,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DUK,DUK,Duke Energy,Utilities,0001326160,1976-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DV,DV,,,,,2012-09-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DVA,DVA,DaVita,Health Care,0000927066,2008-07-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DVN,DVN,Devon Energy,Energy,0001090012,2000-08-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DWDP,DWDP,,,,2017-09-01,2019-06-02,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DXC,DXC,,,,2017-04-04,2023-10-02,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DXCM,DXCM,Dexcom,Health Care,0001093557,2020-05-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+DYN,DYN,,,,,2009-12-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EA,EA,,,,,2026-08-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EBAY,EBAY,eBay Inc.,Consumer Discretionary,0001065088,2002-07-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ECHO,ECHO,EchoStar,Communication Services,0001415404,2026-03-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ECL,ECL,Ecolab,Materials,0000031462,1989-01-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ED,ED,Consolidated Edison,Utilities,0001047862,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EFX,EFX,Equifax,Industrials,0000033185,1997-06-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EG,EG,Everest Group,Financials,0001095073,2017-06-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EIX,EIX,Edison International,Utilities,0000827052,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EK,EK,,,,,2010-12-16,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EL,EL,Estée Lauder Companies (The),Consumer Staples,0001001250,2006-01-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ELV,ELV,Elevance Health,Health Care,0001156039,2002-07-25,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EMC,EMC,,,,,2016-09-07,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EME,EME,Emcor,Industrials,0000105634,2025-09-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EMN,EMN,,,,,2025-11-03,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EMR,EMR,Emerson Electric,Industrials,0000032604,1965-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ENDP,ENDP,,,,2015-01-27,2017-03-01,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ENPH,ENPH,,,,2021-01-07,2025-09-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EOG,EOG,EOG Resources,Energy,0000821189,2000-11-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EP,EP,,,,,2012-05-16,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EPAM,EPAM,,,,2021-12-14,2026-06-01,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EQIX,EQIX,Equinix,Real Estate,0001101239,2015-03-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EQT,EQT,EQT Corporation,Energy,0000033213,,2018-11-12,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EQT,EQT,EQT Corporation,Energy,0000033213,2022-10-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ERIE,ERIE,Erie Indemnity,Financials,0000922621,2024-09-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ES,ES,Eversource Energy,Utilities,0000072741,2009-07-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ESRX,ESRX,,,,2003-09-25,2018-12-23,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ESS,ESS,Essex Property Trust,Real Estate,0000920522,2014-04-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ESV,ESV,,,,2012-07-31,2016-03-29,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ETFC,ETFC,,,,,2020-10-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ETN,ETN,Eaton Corporation,Industrials,0001551182,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ETR,ETR,Entergy,Utilities,0000065984,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ETSY,ETSY,,,,2020-09-21,2024-09-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EVHC,EVHC,,,,2016-12-02,2018-10-10,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EVRG,EVRG,Evergy,Utilities,0001711269,2018-06-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EW,EW,Edwards Lifesciences,Health Care,0001099800,2011-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EXC,EXC,Exelon,Utilities,0001109357,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EXE,EXE,Expand Energy,Energy,0000895126,2025-03-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EXPD,EXPD,Expeditors International,Industrials,0000746515,2007-10-10,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EXPE,EXPE,Expedia Group,Consumer Discretionary,0001324424,2007-10-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+EXR,EXR,Extra Space Storage,Real Estate,0001289490,2016-01-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+F,F,Ford Motor Company,Consumer Discretionary,0000037996,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FANG,FANG,Diamondback Energy,Energy,0001539838,2018-12-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FAST,FAST,Fastenal,Industrials,0000815556,2008-09-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FBHS,FBHS,,,,2016-06-22,2022-12-18,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FCX,FCX,Freeport-McMoRan,Materials,0000831259,2011-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FDC,FDC,,,,,2007-09-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FDO,FDO,,,,,2015-07-07,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FDS,FDS,FactSet,Financials,0001013237,2021-12-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FDX,FDX,FedEx,Industrials,0001048911,1980-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FDXF,FDXF,FedEx Freight,Industrials,0002082247,2026-06-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FE,FE,FirstEnergy,Utilities,0001031296,1997-11-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FERG,FERG,Ferguson Enterprises,Industrials,0002011641,2026-08-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FFIV,FFIV,"F5, Inc.",Information Technology,0001048695,2010-12-17,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FHN,FHN,,,,,2013-06-20,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FICO,FICO,Fair Isaac,Information Technology,0000814547,2023-03-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FII,FII,,,,,2013-01-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FIS,FIS,Fidelity National Information Services,Financials,0001136893,2006-11-10,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FISV,FISV,Fiserv,Financials,0000798354,2001-04-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FITB,FITB,Fifth Third Bancorp,Financials,0000035527,1996-03-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FIX,FIX,Comfort Systems USA,Industrials,0001035983,2025-12-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FL,FL,,,,2016-04-04,2019-08-08,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FLEX,FLEX,Flex Ltd.,Information Technology,0000866374,2026-06-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FLIR,FLIR,,,,,2021-05-13,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FLR,FLR,,,,,2019-06-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FLS,FLS,,,,,2021-03-21,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FMC,FMC,,,,2009-08-19,2025-03-23,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FNM,FNM,,,,,2008-09-11,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FOSL,FOSL,,,,2012-04-03,2016-01-04,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FOX,FOX,Fox Corporation (Class B),Communication Services,0001754301,2019-03-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FOXA,FOXA,Fox Corporation (Class A),Communication Services,0001754301,2019-03-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FRC,FRC,,,,2019-01-02,2023-05-03,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FRE,FRE,,,,,2008-09-11,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FRT,FRT,Federal Realty Investment Trust,Real Estate,0000034903,2016-02-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FRX,FRX,,,,,2014-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FSLR,FSLR,First Solar,Information Technology,0001274494,,2017-03-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FSLR,FSLR,First Solar,Information Technology,0001274494,2022-12-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FTI,FTI,,,,2009-06-05,2021-02-11,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FTNT,FTNT,Fortinet,Information Technology,0001262039,2018-10-11,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FTR,FTR,,,,,2017-03-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+FTV,FTV,Fortive,Industrials,0001659166,2016-07-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GAS,GAS,,,,,2016-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GD,GD,General Dynamics,Industrials,0000040533,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GDDY,GDDY,GoDaddy,Information Technology,0001609711,2024-06-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GE,GE,GE Aerospace,Industrials,0000040545,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GEHC,GEHC,GE HealthCare,Health Care,0001932393,2023-01-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GEN,GEN,Gen Digital,Information Technology,0000849399,2003-03-25,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GENZ,GENZ,,,,,2011-03-31,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GEV,GEV,GE Vernova,Industrials,0001996810,2024-04-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GGP,GGP,,,,2013-12-10,2018-08-27,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GHC,GHC,,,,,2014-09-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GILD,GILD,Gilead Sciences,Health Care,0000882095,2004-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GIS,GIS,General Mills,Consumer Staples,0000040704,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GL,GL,Globe Life,Financials,0000320335,1989-04-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GLK,GLK,,,,,2005-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GLW,GLW,Corning Inc.,Information Technology,0000024741,1995-02-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GM,GM,General Motors,Consumer Discretionary,0001467858,2013-06-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GMCR,GMCR,,,,2014-03-21,2016-03-06,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GME,GME,,,,2007-12-13,2016-04-24,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GNRC,GNRC,Generac,Industrials,0001474735,2021-03-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GNW,GNW,,,,,2015-11-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GOOG,GOOG,Alphabet Inc. (Class C),Communication Services,0001652044,2014-04-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GOOGL,GOOGL,Alphabet Inc. (Class A),Communication Services,0001652044,2014-04-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GPC,GPC,Genuine Parts Company,Consumer Discretionary,0000040987,1973-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GPN,GPN,Global Payments,Financials,0001123360,2016-04-25,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GPS,GPS,,,,,2022-02-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GR,GR,,,,,2012-07-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GRA,GRA,,,,,2000-12-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GRMN,GRMN,Garmin,Consumer Discretionary,0001121788,2012-12-11,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GRN,GRN,,,,,1998-12-10,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GS,GS,Goldman Sachs,Financials,0000886982,2002-07-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GT,GT,,,,,2019-02-26,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+GWW,GWW,W. W. Grainger,Industrials,0000277135,1981-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HAL,HAL,Halliburton,Energy,0000045012,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HAR,HAR,,,,,2017-03-15,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HAS,HAS,Hasbro,Consumer Discretionary,0000046080,1984-09-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HBAN,HBAN,Huntington Bancshares,Financials,0000049196,1997-08-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HBI,HBI,,,,2015-03-23,2021-12-19,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HCA,HCA,HCA Healthcare,Health Care,0000860730,2015-01-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HCBK,HCBK,,,,,2015-11-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HD,HD,Home Depot (The),Consumer Discretionary,0000354950,1988-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HES,HES,,,,,2025-07-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HFC,HFC,,,,2018-06-18,2021-06-03,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HIG,HIG,Hartford (The),Financials,0000874766,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HII,HII,Huntington Ingalls Industries,Industrials,0001501585,2018-01-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HLT,HLT,Hilton Worldwide,Consumer Discretionary,0001585689,2017-06-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HNG,HNG,,,,,1976-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HNZ,HNZ,,,,,2013-06-05,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HOG,HOG,,,,,2020-06-21,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HOLX,HOLX,,,,2016-03-30,2026-04-08,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HON,HON,Honeywell Technologies,Industrials,0000773840,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HONA,HONA,Honeywell Aerospace,Industrials,0002089271,2026-06-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HOOD,HOOD,Robinhood Markets,Financials,0001783879,2025-09-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HOT,HOT,,,,,2016-09-21,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HP,HP,,,,2010-02-26,2020-05-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HPE,HPE,Hewlett Packard Enterprise,Information Technology,0001645590,2015-11-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HPH,HPH,,,,,1999-06-08,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HPQ,HPQ,HP Inc.,Information Technology,0000047217,1974-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HRB,HRB,,,,,2020-09-20,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HRL,HRL,Hormel Foods,Consumer Staples,0000048465,2009-03-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HSIC,HSIC,Henry Schein,Health Care,0001000228,2015-03-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HSP,HSP,,,,,2015-09-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HST,HST,Host Hotels & Resorts,Real Estate,0001070750,2007-03-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HSY,HSY,Hershey Company (The),Consumer Staples,0000047111,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HUBB,HUBB,Hubbell Incorporated,Industrials,0000048898,2023-10-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HUM,HUM,Humana,Health Care,0000049071,2012-12-10,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+HWM,HWM,Howmet Aerospace,Industrials,0000004281,2020-04-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IBKR,IBKR,Interactive Brokers,Financials,0001381197,2025-08-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IBM,IBM,IBM,Information Technology,0000051143,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ICE,ICE,Intercontinental Exchange,Financials,0001571949,2007-09-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IDXX,IDXX,Idexx Laboratories,Health Care,0000874716,2017-01-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IEX,IEX,IDEX Corporation,Industrials,0000832101,2019-08-09,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IFF,IFF,International Flavors & Fragrances,Materials,0000051253,1976-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IGT,IGT,,,,,2014-06-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ILMN,ILMN,"Illumina, Inc.",Health Care,0001110803,2015-11-19,2024-06-23,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ILMN,ILMN,"Illumina, Inc.",Health Care,0001110803,2026-09-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+INCY,INCY,Incyte,Health Care,0000879169,2017-02-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+INFO,INFO,,,,2017-06-02,2022-03-01,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+INTC,INTC,Intel,Information Technology,0000050863,1976-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+INTU,INTU,Intuit,Information Technology,0000896878,2000-12-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+INVH,INVH,Invitation Homes,Real Estate,0001687229,2022-09-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IP,IP,International Paper,Materials,0000051434,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IPG,IPG,,,,,2025-11-27,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IPGP,IPGP,,,,2018-03-07,2022-06-20,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IQV,IQV,IQVIA,Health Care,0001478242,2017-11-15,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IR,IR,Ingersoll Rand,Industrials,0001699150,2020-03-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IRM,IRM,Iron Mountain,Real Estate,0001020569,2009-01-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ISRG,ISRG,Intuitive Surgical,Health Care,0001035267,2008-06-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IT,IT,Gartner,Information Technology,0000749251,2017-04-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ITT |,ITT |,,,,,2011-10-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ITW,ITW,Illinois Tool Works,Industrials,0000049826,1986-02-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+IVZ,IVZ,Invesco,Financials,0000914208,2008-08-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+J,J,Jacobs Solutions,Industrials,0000052988,2007-10-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JBHT,JBHT,J.B. Hunt,Industrials,0000728535,2015-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JBL,JBL,Jabil,Information Technology,0000898293,,2014-11-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JBL,JBL,Jabil,Information Technology,0000898293,2023-12-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JCI,JCI,Johnson Controls,Industrials,0000833444,2010-08-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JCP |,JCP |,,,,,2013-12-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JDSU,JDSU,,,,2000-07-27,2013-12-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JEF,JEF,,,,,2019-09-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JKHY,JKHY,Jack Henry & Associates,Financials,0000779152,2018-11-13,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JNJ,JNJ,Johnson & Johnson,Health Care,0000200406,1973-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JNPR,JNPR,,,,2006-06-02,2025-07-08,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JNS,JNS,,,,,2011-11-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JNY,JNY,,,,,2009-03-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JOY,JOY,,,,,2015-10-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JPM,JPM,JPMorgan Chase,Financials,0000019617,1975-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JWN,JWN,,,,,2020-06-21,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+K,K,,,,,2025-12-10,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KBH,KBH,,,,,2009-12-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KDP,KDP,Keurig Dr Pepper,Consumer Staples,0001418135,2022-06-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KEY,KEY,KeyCorp,Financials,0000091576,1994-03-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KEYS,KEYS,Keysight Technologies,Information Technology,0001601046,2018-11-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KFT,KFT,,,,2007-03-30,2012-10-01,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KG,KG,,,,,2010-12-16,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KHC,KHC,Kraft Heinz,Consumer Staples,0001637459,2015-07-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KIM,KIM,Kimco Realty,Real Estate,0000879101,2006-04-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KKR,KKR,KKR & Co.,Financials,0001404912,2024-06-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KLAC,KLAC,KLA Corporation,Information Technology,0000319201,1997-09-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KMB,KMB,Kimberly-Clark,Consumer Staples,0000055785,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KMI,KMI,Kinder Morgan,Energy,0001506307,2012-05-17,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KMX,KMX,,,,2010-06-28,2025-10-30,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KO,KO,Coca-Cola Company (The),Consumer Staples,0000021344,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KR,KR,Kroger,Consumer Staples,0000056873,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KRFT,KRFT,,,,2012-10-02,2015-07-05,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KSE,KSE,,,,,2007-08-23,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KSS,KSS,,,,,2020-09-20,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KSU,KSU,,,,2013-05-23,2021-12-13,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+KVUE,KVUE,,,,2023-08-25,2026-10-29,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+L,L,Loews Corporation,Financials,0000060086,1995-05-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LDOS,LDOS,Leidos,Industrials,0001336920,2019-08-09,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LDW,LDW,,,,,1999-12-07,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LEG,LEG,,,,,2021-12-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LEH,LEH,,,,,2008-09-15,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LEN,LEN,Lennar,Consumer Discretionary,0000920760,2005-10-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LH,LH,Labcorp,Health Care,0000920148,2004-11-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LHX,LHX,L3Harris,Industrials,0000202058,2008-09-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LIFE,LIFE,,,,,2014-01-23,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LII,LII,Lennox International,Industrials,0001069202,2024-12-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LIN,LIN,Linde plc,Materials,0001707925,1992-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LITE,LITE,Lumentum,Information Technology,0001633978,2026-03-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LKQ,LKQ,,,,2016-05-23,2025-12-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LLL,LLL,,,,,2019-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LLTC,LLTC,,,,,2017-03-12,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LLY,LLY,Lilly (Eli),Health Care,0000059478,1970-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LM,LM,,,,,2016-12-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LMT,LMT,Lockheed Martin,Industrials,0000936468,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LNC,LNC,,,,,2023-09-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LNT,LNT,Alliant Energy,Utilities,0000352541,2016-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LO,LO,,,,2008-06-10,2015-06-10,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LOW,LOW,Lowe's,Consumer Discretionary,0000060667,1984-02-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LRCX,LRCX,Lam Research,Information Technology,0000707549,2012-06-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LSI,LSI,,,,,2014-05-07,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LULU,LULU,Lululemon Athletica,Consumer Discretionary,0001397187,2023-10-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LUMN,LUMN,,,,,2023-03-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LUV,LUV,Southwest Airlines,Industrials,0000092380,1994-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LVLT,LVLT,,,,2014-11-05,2017-10-12,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LVS,LVS,Las Vegas Sands,Consumer Discretionary,0001300514,2019-10-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LW,LW,,,,2018-12-03,2026-03-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LXK,LXK,,,,,2012-09-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LYB,LYB,LyondellBasell,Materials,0001489393,2012-09-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+LYV,LYV,Live Nation Entertainment,Communication Services,0001335258,2019-12-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+M,M,,,,,2020-04-05,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MA,MA,Mastercard,Financials,0001141391,2008-07-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MAA,MAA,Mid-America Apartment Communities,Real Estate,0000912595,2016-12-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MAC,MAC,,,,2013-05-08,2019-12-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MAR,MAR,Marriott International,Consumer Discretionary,0001048286,1998-05-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MAS,MAS,Masco,Industrials,0000062996,1981-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MAT,MAT,,,,,2019-06-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MBC,MBC,,,,2022-12-15,2022-12-18,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MBI,MBI,,,,,2009-12-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MCD,MCD,McDonald's,Consumer Discretionary,0000063908,1970-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MCHP,MCHP,Microchip Technology,Information Technology,0000827054,2007-09-07,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MCK,MCK,McKesson,Health Care,0000927653,,1994-09-29,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MCO,MCO,Moody's Corporation,Financials,0001059556,1998-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MDLZ,MDLZ,Mondelez International,Consumer Staples,0001103982,2012-10-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MDP,MDP,,,,,2011-01-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MDT,MDT,Medtronic,Health Care,0001613103,1986-10-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MEE,MEE,,,,2008-06-23,2011-05-31,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MET,MET,MetLife,Financials,0001099219,2000-12-11,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+META,META,Meta Platforms,Communication Services,0001326801,2013-12-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MFE,MFE,,,,,2011-02-27,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MGM,MGM,MGM Resorts,Consumer Discretionary,0000789570,2017-07-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MHK,MHK,,,,2013-12-23,2025-12-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MHS,MHS,,,,,2012-04-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MI,MI,,,,,2011-07-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MIL,MIL,,,,,2010-07-13,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MJN,MJN,,,,2009-12-18,2017-06-18,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MKC,MKC,McCormick & Company,Consumer Staples,0000063754,2003-03-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MKTX,MKTX,,,,2019-07-01,2025-09-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MLM,MLM,Martin Marietta Materials,Materials,0000916076,2014-07-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MMI,MMI,,,,2011-01-03,2012-05-20,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MMM,MMM,3M,Industrials,0000066740,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MNK,MNK,,,,2014-08-18,2017-07-25,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MNST,MNST,Monster Beverage,Consumer Staples,0000865752,2012-06-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MO,MO,Altria,Consumer Staples,0000764180,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MOH,MOH,,,,2022-03-02,2026-03-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MOLX,MOLX,,,,,2013-12-09,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MON,MON,,,,,2018-06-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MOS,MOS,Mosaic Company (The),Materials,0001285785,2011-09-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MPC,MPC,Marathon Petroleum,Energy,0001510295,2011-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MPWR,MPWR,Monolithic Power Systems,Information Technology,0001280452,2021-02-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MRK,MRK,Merck & Co.,Health Care,0000310158,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MRNA,MRNA,Moderna,Health Care,0001682852,2021-07-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MRO,MRO,,,,,2024-11-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MRSH,MRSH,Marsh McLennan,Financials,0000062709,1987-08-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MRVL,MRVL,Marvell Technology,Information Technology,0001835632,2026-06-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MS,MS,Morgan Stanley,Financials,0000895421,1993-07-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MSCI,MSCI,MSCI,Financials,0001408198,2018-04-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MSFT,MSFT,Microsoft,Information Technology,0000789019,1994-06-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MSI,MSI,Motorola Solutions,Information Technology,0000068505,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MTB,MTB,M&T Bank,Financials,0000036270,2004-02-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MTCH,MTCH,,,,2021-09-20,2026-03-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MTD,MTD,Mettler Toledo,Health Care,0001037646,2016-09-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MU,MU,Micron Technology,Information Technology,0000723125,1994-09-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MUR,MUR,,,,,2017-07-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MWW,MWW,,,,,2011-12-15,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MXIM,MXIM,,,,,2007-09-26,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+MXIM,MXIM,,,,2018-12-03,2021-08-29,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NAVI,NAVI,,,,2014-05-01,2018-06-04,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NBL,NBL,,,,,2020-10-11,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NBR,NBR,,,,,2015-03-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NCLH,NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,0001513761,2017-10-13,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NCR,NCR,,,,,2007-09-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NDAQ,NDAQ,"Nasdaq, Inc.",Financials,0001120193,2008-10-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NDSN,NDSN,Nordson Corporation,Industrials,0000072331,2022-02-15,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NE,NE,,,,,2015-07-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NEE,NEE,NextEra Energy,Utilities,0000753308,1976-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NEM,NEM,Newmont,Materials,0001164727,1969-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NFLX,NFLX,Netflix,Communication Services,0001065280,2010-12-17,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NFX,NFX,,,,2010-12-17,2019-02-14,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NI,NI,NiSource,Utilities,0001111711,2000-11-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NKE,NKE,"Nike, Inc.",Consumer Discretionary,0000320187,1988-11-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NKTR,NKTR,,,,2018-03-19,2019-10-02,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NLSN,NLSN,,,,2013-07-08,2022-10-11,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NOC,NOC,Northrop Grumman,Industrials,0001133421,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NOV,NOV,,,,,2021-09-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NOVL,NOVL,,,,,2011-04-26,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NOW,NOW,ServiceNow,Information Technology,0001373715,2019-11-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NRG,NRG,NRG Energy,Utilities,0001013871,2010-01-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NSC,NSC,Norfolk Southern,Industrials,0000702165,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NSM,NSM,,,,,2011-09-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NTAP,NTAP,NetApp,Information Technology,0001002047,1999-06-25,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NTRS,NTRS,Northern Trust,Financials,0000073124,1998-01-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NUE,NUE,Nucor,Materials,0000073309,1985-04-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NVDA,NVDA,Nvidia,Information Technology,0001045810,2001-11-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NVLS,NVLS,,,,,2012-06-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NVR,NVR,"NVR, Inc.",Consumer Discretionary,0000906163,2019-09-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NWL,NWL,,,,,2023-09-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NWS,NWS,News Corp (Class B),Communication Services,0001564708,2015-09-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NWSA,NWSA,News Corp (Class A),Communication Services,0001564708,2013-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NXPI,NXPI,NXP Semiconductors,Information Technology,0001413447,2021-03-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NYT,NYT,,,,,2010-12-16,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+NYX,NYX,,,,,2013-11-12,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+O,O,Realty Income,Real Estate,0000726728,2015-04-07,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ODFL,ODFL,Old Dominion,Industrials,0000878927,2019-12-09,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ODP,ODP,,,,,2010-12-16,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+OGN,OGN,,,,2021-06-03,2023-10-17,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+OI,OI,,,,,2000-12-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+OI,OI,,,,2008-12-31,2016-12-01,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+OKE,OKE,Oneok,Energy,0001039684,2010-03-15,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+OKTA,OKTA,"Okta, Inc.",Information Technology,0001660134,2026-10-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+OMC,OMC,Omnicom Group,Communication Services,0000029989,1997-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+OMX,OMX,,,,,2008-06-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ON,ON,ON Semiconductor,Information Technology,0001097864,2022-06-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ORCL,ORCL,Oracle Corporation,Information Technology,0001341439,1989-08-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ORLY,ORLY,O'Reilly Automotive,Consumer Discretionary,0000898173,2009-03-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+OTIS,OTIS,Otis Worldwide,Industrials,0001781335,2020-04-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+OXY,OXY,Occidental Petroleum,Energy,0000797468,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+P,P,Everpure,Information Technology,0001474432,2026-09-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PANW,PANW,Palo Alto Networks,Information Technology,0001327567,2023-06-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PAYC,PAYC,,,,2020-01-28,2026-03-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PAYX,PAYX,Paychex,Industrials,0000723531,1998-10-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PBCT,PBCT,,,,,2022-04-03,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PBI,PBI,,,,,2017-02-28,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PCAR,PCAR,Paccar,Industrials,0000075362,1980-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PCG,PCG,PG&E Corporation,Utilities,0001004980,,2019-01-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PCG,PCG,PG&E Corporation,Utilities,0001004980,2022-10-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PCL,PCL,,,,,2016-02-21,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PCP,PCP,,,,,2016-01-31,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PCS,PCS,,,,2009-06-29,2013-04-29,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PDCO,PDCO,,,,,2018-03-18,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PEG,PEG,Public Service Enterprise Group,Utilities,0000788784,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PENN,PENN,,,,2021-03-22,2022-09-18,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PEP,PEP,PepsiCo,Consumer Staples,0000077476,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PETM,PETM,,,,2012-10-10,2015-03-11,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PFE,PFE,Pfizer,Health Care,0000078003,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PFG,PFG,Principal Financial Group,Financials,0001126328,2002-07-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PG,PG,Procter & Gamble,Consumer Staples,0000080424,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PGN,PGN,,,,,2012-07-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PGR,PGR,Progressive Corporation,Financials,0000080661,1997-08-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PH,PH,Parker Hannifin,Industrials,0000076334,1985-11-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PHM,PHM,PulteGroup,Consumer Discretionary,0000822416,1984-04-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PKG,PKG,Packaging Corporation of America,Materials,0000075677,2017-07-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PLD,PLD,Prologis,Real Estate,0001045609,2003-07-17,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PLL,PLL,,,,,2015-08-27,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PLTR,PLTR,Palantir Technologies,Information Technology,0001321655,2024-09-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PM,PM,Philip Morris International,Consumer Staples,0001413329,2008-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PNC,PNC,PNC Financial Services,Financials,0000713676,1988-04-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PNR,PNR,Pentair,Industrials,0000077360,2012-10-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PNW,PNW,Pinnacle West Capital,Utilities,0000764622,1999-10-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PODD,PODD,Insulet Corporation,Health Care,0001145197,2023-03-15,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+POM,POM,,,,,2016-03-29,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+POOL,POOL,,,,2020-10-07,2026-06-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PPG,PPG,PPG Industries,Materials,0000079879,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PPL,PPL,PPL Corporation,Utilities,0000922224,2001-10-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PRGO,PRGO,,,,2011-12-16,2021-09-19,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PRU,PRU,Prudential Financial,Financials,0001137774,2002-07-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PSA,PSA,Public Storage,Real Estate,0001393311,2005-08-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PSX,PSX,Phillips 66,Energy,0001534701,2012-04-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PTC,PTC,PTC Inc.,Information Technology,0000857005,2021-04-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PTV,PTV,,,,,2010-11-16,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PVH,PVH,,,,2013-02-15,2022-09-18,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PWR,PWR,Quanta Services,Industrials,0001050915,2009-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PXD,PXD,,,,,2024-05-07,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+PYPL,PYPL,PayPal,Financials,0001633917,2015-07-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+Q,Q,Qnity Electronics,Information Technology,0002058873,,2011-03-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+Q,Q,Qnity Electronics,Information Technology,0002058873,2017-08-29,2017-11-14,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+Q,Q,Qnity Electronics,Information Technology,0002058873,2025-11-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+QCOM,QCOM,Qualcomm,Information Technology,0000804328,1999-07-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+QEP,QEP,,,,2010-06-30,2015-06-30,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+QRVO,QRVO,,,,2015-06-11,2024-12-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+QTRN,QTRN,,,,,2003-09-24,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+R,R,,,,,2017-06-18,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RAD,RAD,,,,,2000-07-26,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RAI,RAI,,,,,2017-07-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RCL,RCL,Royal Caribbean Group,Consumer Discretionary,0000884887,2014-12-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RDC,RDC,,,,,2014-08-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RDDT,RDDT,Reddit,Communication Services,0001713445,2026-08-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+REG,REG,Regency Centers,Real Estate,0000910606,2017-03-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+REGN,REGN,Regeneron Pharmaceuticals,Health Care,0000872589,2013-04-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RF,RF,Regions Financial Corporation,Financials,0001281761,1998-08-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RHI,RHI,,,,,2024-06-23,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RHT,RHT,,,,,2019-07-14,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RIG,RIG,,,,2013-10-29,2017-07-25,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RJF,RJF,Raymond James Financial,Financials,0000720005,2017-03-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RL,RL,Ralph Lauren Corporation,Consumer Discretionary,0001037038,2007-02-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RMD,RMD,ResMed,Health Care,0000943819,2017-07-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ROK,ROK,Rockwell Automation,Industrials,0001024478,2000-03-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ROL,ROL,"Rollins, Inc.",Industrials,0000084839,2018-10-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ROP,ROP,Roper Technologies,Information Technology,0000882835,2009-12-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ROST,ROST,Ross Stores,Consumer Discretionary,0000745732,2009-12-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RRC,RRC,,,,2007-12-20,2018-06-17,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RRD,RRD,,,,,2012-12-10,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RSG,RSG,Republic Services,Industrials,0001060391,2008-12-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RSH,RSH,,,,,2011-06-29,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RTN,RTN,,,,,2020-04-05,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RTX,RTX,RTX Corporation,Industrials,0000101829,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RVTY,RVTY,Revvity,Health Care,0000031791,1985-05-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+RX,RX,,,,,2010-02-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+S,S,,,,,2013-07-07,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SAI,SAI,,,,2009-12-18,2013-09-19,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SBAC,SBAC,SBA Communications,Real Estate,0001034054,2017-09-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SBL,SBL,,,,2000-12-05,2007-01-09,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SBNY,SBNY,,,,2021-12-20,2023-03-14,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SBUX,SBUX,Starbucks,Consumer Discretionary,0000829224,2000-06-07,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SCG,SCG,,,,,2019-01-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SCHW,SCHW,Charles Schwab Corporation,Financials,0000316709,1997-06-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SE,SE,,,,,2017-02-27,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SEDG,SEDG,,,,2021-12-20,2023-12-17,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SEE,SEE,,,,,2023-12-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SGP,SGP,,,,,2009-11-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SHLD,SHLD,,,,,2012-09-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SHW,SHW,Sherwin-Williams,Materials,0000089800,1964-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SIAL,SIAL,,,,,2015-11-18,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SIG,SIG,,,,2015-07-29,2018-03-18,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SII,SII,,,,,2010-08-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SIVB,SIVB,,,,2018-03-19,2023-03-14,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SJM,SJM,J.M. Smucker Company (The),Consumer Staples,0000091419,2008-11-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SKYD,SKYD,Skydance,Communication Services,0002041610,1994-09-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SLB,SLB,Schlumberger,Energy,0000087347,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SLE,SLE,,,,,2012-06-28,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SLG,SLG,,,,2015-03-23,2021-03-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SLM,SLM,,,,,2014-04-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SLR,SLR,,,,,2007-10-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SMCI,SMCI,Supermicro,Information Technology,0001375365,2024-03-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SMS,SMS,,,,,2000-06-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SNA,SNA,Snap-on,Industrials,0000091440,1982-09-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SNDK,SNDK,Sandisk,Information Technology,0002023554,,2016-05-12,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SNDK,SNDK,Sandisk,Information Technology,0002023554,2025-11-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SNI,SNI,,,,,2018-03-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SNPS,SNPS,Synopsys,Information Technology,0000883241,2017-03-16,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SO,SO,Southern Company,Utilities,0000092122,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SOLS,SOLS,,,,2025-10-30,2025-12-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SOLV,SOLV,Solventum,Health Care,0001964738,2024-04-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SPG,SPG,Simon Property Group,Real Estate,0001063761,2002-06-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SPGI,SPGI,S&P Global,Financials,0000064040,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SPLS,SPLS,,,,,2017-09-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SRCL,SRCL,,,,,2018-12-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SRE,SRE,Sempra,Utilities,0001032208,2017-03-17,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+STE,STE,Steris,Health Care,0001757898,2019-12-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+STI,STI,,,,,2019-12-08,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+STJ,STJ,,,,,2017-01-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+STLD,STLD,Steel Dynamics,Materials,0001022671,2022-12-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+STR,STR,,,,,2010-06-29,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+STT,STT,State Street Corporation,Financials,0000093751,2003-03-14,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+STX,STX,Seagate Technology,Information Technology,0001137789,2012-07-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+STZ,STZ,Constellation Brands,Consumer Staples,0000016918,2005-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SUN,SUN,,,,,1998-12-10,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SVU,SVU,,,,,2012-04-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SW,SW,Smurfit Westrock,Materials,0002005951,2024-07-08,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SWK,SWK,Stanley Black & Decker,Industrials,0000093556,1982-09-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SWKS,SWKS,Skyworks Solutions,Information Technology,0000004127,2015-03-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SWN,SWN,,,,,2017-04-03,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SWY,SWY,,,,,2015-01-26,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SYF,SYF,Synchrony Financial,Financials,0001601712,2015-11-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SYK,SYK,Stryker Corporation,Health Care,0000310764,2000-12-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+SYY,SYY,Sysco,Consumer Staples,0000096021,1986-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+T,T,AT&T,Communication Services,0000732717,,2005-11-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TAP,TAP,,,,,2026-09-20,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TDC,TDC,,,,2007-10-01,2017-06-18,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TDG,TDG,TransDigm Group,Industrials,0001260221,2016-06-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TDY,TDY,Teledyne Technologies,Information Technology,0001094285,2020-06-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TE,TE,,,,,2016-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TECH,TECH,Bio-Techne,Health Care,0000842023,2021-08-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TEG,TEG,,,,,2015-06-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TEL,TEL,TE Connectivity,Information Technology,0001385157,,2009-06-24,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TEL,TEL,TE Connectivity,Information Technology,0001385157,2011-10-14,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TER,TER,Teradyne,Information Technology,0000097210,,2013-12-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TER,TER,Teradyne,Information Technology,0000097210,2020-09-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TFC,TFC,Truist Financial,Financials,0000092230,1997-12-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TFCF,TFCF,,,,,2019-03-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TFCFA,TFCFA,,,,,2019-03-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TFX,TFX,,,,2019-01-18,2025-03-23,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TGNA,TGNA,,,,,2017-06-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TGT,TGT,Target Corporation,Consumer Staples,0000027419,1976-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+THC,THC,,,,,2016-04-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TIE,TIE,,,,,2012-12-20,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TIF,TIF,,,,,2021-01-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TJX,TJX,TJX Companies,Consumer Discretionary,0000109198,1985-09-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TKO,TKO,TKO Group Holdings,Communication Services,0001973266,2025-03-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TLAB,TLAB,,,,,2011-12-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TMC,TMC,,,,,2000-06-11,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TMO,TMO,Thermo Fisher Scientific,Health Care,0000097745,2004-08-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TMUS,TMUS,T-Mobile US,Communication Services,0001283699,2019-07-15,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TPL,TPL,Texas Pacific Land Corporation,Energy,0001811074,2024-11-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TPR,TPR,"Tapestry, Inc.",Consumer Discretionary,0001116132,2004-09-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TRB,TRB,,,,,2007-12-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TRGP,TRGP,Targa Resources,Energy,0001389170,2022-10-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TRIP,TRIP,,,,2011-12-20,2019-12-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TRMB,TRMB,Trimble Inc.,Information Technology,0000864749,2021-01-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TROW,TROW,T. Rowe Price,Financials,0001113169,2019-07-29,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TRV,TRV,Travelers Companies (The),Financials,0000086312,2002-08-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TSCO,TSCO,Tractor Supply,Consumer Discretionary,0000916365,2014-01-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TSG,TSG,,,,,2007-03-29,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TSLA,TSLA,"Tesla, Inc.",Consumer Discretionary,0001318605,2020-12-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TSN,TSN,Tyson Foods,Consumer Staples,0000100493,2005-08-10,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TSS,TSS,,,,,2019-09-22,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TT,TT,Trane Technologies,Industrials,0001466258,2010-11-17,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TTD,TTD,,,,2025-07-18,2026-09-20,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TTWO,TTWO,Take-Two Interactive,Communication Services,0000946581,2018-03-19,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TWC,TWC,,,,,2016-05-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TWLO,TWLO,Twilio,Information Technology,0001447669,2026-10-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TWTR,TWTR,,,,2018-06-07,2022-10-31,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TWX,TWX,,,,,2018-06-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TXN,TXN,Texas Instruments,Information Technology,0000097476,2001-03-12,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TXT,TXT,Textron,Industrials,0000217346,1978-12-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TYC,TYC,,,,2010-08-26,2016-09-05,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+TYL,TYL,Tyler Technologies,Information Technology,0000860731,2020-06-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UA,UA,,,,2014-05-01,2022-06-20,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UAA,UAA,,,,,2022-06-20,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UAL,UAL,United Airlines Holdings,Industrials,0000100517,2015-09-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UBER,UBER,Uber,Industrials,0001543151,2023-12-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UDR,UDR,"UDR, Inc.",Real Estate,0000074208,2016-03-07,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UHS,UHS,Universal Health Services,Health Care,0000352915,2014-09-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ULTA,ULTA,Ulta Beauty,Consumer Discretionary,0001403568,2016-04-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UNH,UNH,UnitedHealth Group,Health Care,0000731766,1994-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UNM,UNM,,,,,2021-09-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UNP,UNP,Union Pacific Corporation,Industrials,0000100885,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+UPS,UPS,United Parcel Service,Industrials,0001090727,2002-07-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+URBN,URBN,,,,,2017-03-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+URI,URI,United Rentals,Industrials,0001067701,2014-09-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+USB,USB,U.S. Bancorp,Financials,0000036104,1999-11-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+USL,USL,,,,,1997-06-16,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+V,V,Visa Inc.,Financials,0001403161,2009-12-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VAR,VAR,,,,,2021-04-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VEEV,VEEV,Veeva Systems,Health Care,0001393052,2026-05-07,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VFC,VFC,,,,,2024-04-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VIAB,VIAB,,,,,2019-12-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VICI,VICI,Vici Properties,Real Estate,0001705696,2022-06-08,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VLO,VLO,Valero Energy,Energy,0001035002,2002-12-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VLTO,VLTO,Veralto,Industrials,0001967680,2023-10-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VMC,VMC,Vulcan Materials Company,Materials,0001396009,1999-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VMRK,VMRK,Vivmark Residential,Real Estate,0000906107,2001-12-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VNO,VNO,,,,,2023-01-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VNT,VNT,,,,2020-10-09,2021-03-21,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VRSK,VRSK,Verisk Analytics,Industrials,0001442145,2015-10-07,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VRSN,VRSN,Verisign,Information Technology,0001014473,2006-02-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VRT,VRT,Vertiv,Industrials,0001674101,2026-03-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VRTX,VRTX,Vertex Pharmaceuticals,Health Care,0000875320,2013-09-20,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VST,VST,Vistra Corp.,Utilities,0001692819,2024-05-08,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VTR,VTR,Ventas,Real Estate,0000740260,2009-03-03,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VTRS,VTRS,Viatris,Health Care,0001792044,2004-04-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VYLR,VYLR,Vylor,Consumer Staples,0002128626,2026-10-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+VZ,VZ,Verizon,Communication Services,0000732712,1983-11-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WAB,WAB,Wabtec,Industrials,0000943452,2019-02-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WAT,WAT,Waters Corporation,Health Care,0001000697,2002-01-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WB,WB,,,,,2008-12-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WBA,WBA,,,,,2025-08-27,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WBD,WBD,,,,2022-04-11,2026-10-05,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WCG,WCG,,,,2018-09-14,2020-01-27,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WDAY,WDAY,"Workday, Inc.",Information Technology,0001327811,2024-12-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WDC,WDC,Western Digital,Information Technology,0000106040,2009-07-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WEC,WEC,WEC Energy Group,Utilities,0000783325,2008-10-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WELL,WELL,Welltower,Real Estate,0000766704,2009-01-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WFC,WFC,Wells Fargo,Financials,0000072971,1976-06-30,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WFM,WFM,,,,,2017-08-28,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WFR,WFR,,,,,2011-12-15,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WHR,WHR,,,,,2024-03-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WIN,WIN,,,,,2015-04-06,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WLTW,WLTW,,,,2016-01-05,2022-01-09,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WM,WM,Waste Management,Industrials,0000823768,1998-08-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WMB,WMB,Williams Companies,Energy,0000107263,1975-03-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WMT,WMT,Walmart,Consumer Staples,0000104169,1982-08-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WPX,WPX,,,,2011-12-31,2014-03-20,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WRB,WRB,W. R. Berkley Corporation,Financials,0000011544,2019-12-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WSM,WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,0000719955,2025-03-24,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WST,WST,West Pharmaceutical Services,Health Care,0000105770,2020-05-22,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WTW,WTW,Willis Towers Watson,Financials,0001140536,2022-01-10,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WU,WU,,,,,2021-12-19,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WY,WY,Weyerhaeuser,Real Estate,0000106535,1979-10-01,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WYN,WYN,,,,,2018-05-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+WYNN,WYNN,Wynn Resorts,Consumer Discretionary,0001174922,2008-11-14,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+X,X,,,,,2014-07-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XEC,XEC,,,,2014-06-20,2020-03-02,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XEL,XEL,Xcel Energy,Utilities,0000072903,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XL,XL,,,,,2018-09-13,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XLNX,XLNX,,,,,2022-02-14,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XOM,XOM,ExxonMobil,Energy,0002115436,1957-03-04,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XRAY,XRAY,,,,,2024-04-02,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XRX,XRX,,,,,2021-03-21,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XTO,XTO,,,,,2010-06-27,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XYL,XYL,Xylem Inc.,Industrials,0001524472,2011-10-31,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+XYZ,XYZ,"Block, Inc.",Financials,0001512673,2025-07-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+YHOO,YHOO,,,,1999-12-08,2017-06-18,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+YUM,YUM,Yum! Brands,Consumer Discretionary,0001041061,1997-10-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ZBH,ZBH,Zimmer Biomet,Health Care,0001136869,2001-08-07,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ZBRA,ZBRA,Zebra Technologies,Information Technology,0000877212,2019-12-23,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ZION,ZION,,,,,2024-03-17,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ZTS,ZTS,Zoetis,Health Care,0001555280,2013-06-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30

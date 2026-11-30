@@ -26,12 +26,19 @@ class PricePanel:
     opens: pd.DataFrame
     closes: pd.DataFrame
     volumes: pd.DataFrame
+    highs: Optional[pd.DataFrame] = None
+    lows: Optional[pd.DataFrame] = None
 
     def __post_init__(self) -> None:
-        if not self.opens.index.equals(self.closes.index) or not self.opens.index.equals(self.volumes.index):
-            raise ValueError("Open, close, and volume panels must share an index")
-        if list(self.opens.columns) != list(self.closes.columns) or list(self.opens.columns) != list(self.volumes.columns):
-            raise ValueError("Open, close, and volume panels must share columns")
+        if self.highs is None:
+            self.highs = pd.DataFrame(index=self.closes.index, columns=self.closes.columns, dtype=float)
+        if self.lows is None:
+            self.lows = pd.DataFrame(index=self.closes.index, columns=self.closes.columns, dtype=float)
+        frames = (self.opens, self.closes, self.volumes, self.highs, self.lows)
+        if any(not self.opens.index.equals(frame.index) for frame in frames[1:]):
+            raise ValueError("Open, high, low, close, and volume panels must share an index")
+        if any(list(self.opens.columns) != list(frame.columns) for frame in frames[1:]):
+            raise ValueError("Open, high, low, close, and volume panels must share columns")
 
     @property
     def index(self) -> pd.DatetimeIndex:
@@ -48,10 +55,18 @@ class PricePanel:
             opens=self.opens.iloc[:end],
             closes=self.closes.iloc[:end],
             volumes=self.volumes.iloc[:end],
+            highs=self.highs.iloc[:end],
+            lows=self.lows.iloc[:end],
         )
 
     def copy(self) -> "PricePanel":
-        return PricePanel(self.opens.copy(), self.closes.copy(), self.volumes.copy())
+        return PricePanel(
+            self.opens.copy(),
+            self.closes.copy(),
+            self.volumes.copy(),
+            self.highs.copy(),
+            self.lows.copy(),
+        )
 
     def slice(self, start: Optional[pd.Timestamp] = None, end: Optional[pd.Timestamp] = None) -> "PricePanel":
         """Inclusive date clip. ``end`` is the last session to keep."""
@@ -60,7 +75,13 @@ class PricePanel:
             idx = idx[idx >= pd.Timestamp(start)]
         if end is not None:
             idx = idx[idx <= pd.Timestamp(end)]
-        return PricePanel(self.opens.loc[idx], self.closes.loc[idx], self.volumes.loc[idx])
+        return PricePanel(
+            self.opens.loc[idx],
+            self.closes.loc[idx],
+            self.volumes.loc[idx],
+            self.highs.loc[idx],
+            self.lows.loc[idx],
+        )
 
 
 def _normalize_ohlcv(df: pd.DataFrame) -> pd.DataFrame:
@@ -98,12 +119,13 @@ def panel_from_frames(
         raise ValueError("Price frames are empty")
     tickers = list(normalized)
     opens = pd.DataFrame({t: normalized[t]["Open"].reindex(master) for t in tickers}, index=master)
+    highs = pd.DataFrame({t: normalized[t]["High"].reindex(master) for t in tickers}, index=master)
+    lows = pd.DataFrame({t: normalized[t]["Low"].reindex(master) for t in tickers}, index=master)
     closes = pd.DataFrame({t: normalized[t]["Close"].reindex(master) for t in tickers}, index=master)
     volumes = pd.DataFrame({t: normalized[t]["Volume"].reindex(master) for t in tickers}, index=master)
-    opens.index.name = "date"
-    closes.index.name = "date"
-    volumes.index.name = "date"
-    return PricePanel(opens=opens, closes=closes, volumes=volumes)
+    for frame in (opens, highs, lows, closes, volumes):
+        frame.index.name = "date"
+    return PricePanel(opens=opens, closes=closes, volumes=volumes, highs=highs, lows=lows)
 
 
 def panel_from_csv(path: str) -> PricePanel:

@@ -30,7 +30,35 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--end", default="2026-11-21")
     parser.add_argument("--benchmark", default="SPY")
     parser.add_argument("--holdout-days", type=int, default=126)
+    parser.add_argument(
+        "--pit-sectors",
+        action="store_true",
+        help="Use point-in-time S&P 500 tech, financials, and health care members",
+    )
+    parser.add_argument(
+        "--desk-signal",
+        action="store_true",
+        help="Test the published breakout rule on the point-in-time sector subset",
+    )
     args = parser.parse_args(argv)
+    if args.desk_signal:
+        from .desk_study import run_desk_study
+        report = run_desk_study(args.start, args.end, holdout_days=args.holdout_days)
+        print(json.dumps(_jsonable(report), indent=2, default=str))
+        return 0
+    if args.pit_sectors:
+        from .pit_study import load_sector_panel, run_pit_study
+        panel, membership, intervals, filings, skipped, filing_report = load_sector_panel(args.start, args.end)
+        report = run_pit_study(panel, membership, intervals, filings, skipped, holdout_days=args.holdout_days)
+        report["download"] = {
+            "source": "yfinance adjusted daily OHLC; Wikipedia S&P 500 membership; SEC companyfacts",
+            "start": args.start,
+            "end": args.end,
+            "skipped_tickers": skipped,
+            "filings": filing_report,
+        }
+        print(json.dumps(_jsonable(report), indent=2, default=str))
+        return 0
     themes = [part.strip() for part in args.themes.split(",") if part.strip()]
     panel, mapping, skipped = load_theme_panel(themes, args.start, args.end, args.benchmark)
     report = run_study(panel, mapping, benchmark=args.benchmark, holdout_days=args.holdout_days)

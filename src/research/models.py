@@ -41,8 +41,10 @@ def evaluate_horizon(
     holdout_days: int = 126,
     test_days: int = 126,
     round_trip_cost_bps: float = 12.0,
+    feature_columns: list[str] | None = None,
 ) -> HorizonReport:
     """Fit on purged folds, freeze the choice, then score the holdout once."""
+    columns = list(feature_columns or FEATURE_COLUMNS)
     labeled = frame.dropna(subset=["fwd_net", "mom_252_21"]).copy()
     labeled["date"] = pd.to_datetime(labeled["date"])
     dates = pd.DatetimeIndex(trading_index).sort_values().unique()
@@ -55,14 +57,16 @@ def evaluate_horizon(
 
     fold_rows = []
     logistic_scores = []
+    collected: list[pd.DataFrame] = []
     for train_dates, test_dates in folds:
         train = labeled[labeled["date"].isin(train_dates)]
         test = labeled[labeled["date"].isin(test_dates)]
         if len(train) < 50 or test.empty:
             continue
-        scores = _predict_all(train, test)
+        scores = _predict_all(train, test, columns)
         fold_rows.append(_fold_metrics(test, scores))
         logistic_scores.append(scores[["date", "ticker", "fwd_net", "logistic_prob"]])
+        collected.append(scores)
 
     if not fold_rows:
         raise ValueError(f"Validation folds were empty for horizon {horizon}")
@@ -73,7 +77,9 @@ def evaluate_horizon(
     train_dates = pre_holdout_train_dates(dates, horizon, holdout_days)
     train = labeled[labeled["date"].isin(train_dates)]
     holdout_labeled = labeled[labeled["date"] >= cutoff]
-    holdout_scores = _predict_all(train, holdout_labeled) if not holdout_labeled.empty else pd.DataFrame()
+    holdout_scores = _predict_all(train, holdout_labeled, columns) if not holdout_labeled.empty else pd.DataFrame()
+    if not holdout_scores.empty:
+        collected.append(holdout_scores)
     holdout = _score_block(holdout_scores, selected, threshold, round_trip_cost_bps) if not holdout_scores.empty else {}
     holdout["start"] = str(pd.Timestamp(cutoff).date())
     holdout["end"] = str(pd.Timestamp(dates[-1]).date()) if len(dates) else None
@@ -83,19 +89,22 @@ def evaluate_horizon(
         "Holdout rows were not used to choose the model or the probability threshold.",
         "Precision is the share of recommendations with a positive net holding-period return, not the share of up days in a portfolio.",
     ]
-    return HorizonReport(
+    report = HorizonReport(
         horizon=horizon,
         selected_model=selected,
         validation=validation,
         holdout=holdout,
         notes=notes,
     )
+    report.scores = pd.concat(collected, ignore_index=True) if collected else pd.DataFrame()
+    return report
 
 
-def _predict_all(train: pd.DataFrame, test: pd.DataFrame) -> pd.DataFrame:
-    medians = train[FEATURE_COLUMNS].median()
-    x_train = train[FEATURE_COLUMNS].fillna(medians)
-    x_test = test[FEATURE_COLUMNS].fillna(medians)
+def _predict_all(train: pd.DataFrame, test: pd.DataFrame, feature_columns: list[str] | None = None) -> pd.DataFrame:
+    columns = [column for column in (feature_columns or FEATURE_COLUMNS) if column in train.columns]
+    medians = train[columns].median()
+    x_train = train[columns].fillna(medians)
+    x_test = test[columns].fillna(medians)
     out = test[["date", "ticker", "fwd_net", "mom_252_21", "dist_sma_200"]].copy()
     out["momentum"] = test["mom_252_21"].to_numpy()
     out["ridge"] = _ridge_predict(x_train, train["fwd_net"], x_test)
@@ -140,7 +149,11 @@ def _fold_metrics(test: pd.DataFrame, scores: pd.DataFrame) -> dict:
     return row
 
 
-def mean_daily_feature_ics(frame: pd.DataFrame, dates: pd.DatetimeIndex) -> dict:
+def mean_daily_feature_ics(
+    frame: pd.DataFrame,
+    dates: pd.DatetimeIndex,
+    columns: list[str] | None = None,
+) -> dict:
     """Mean daily Spearman IC of each feature against net forward return.
 
     ``dates`` chooses the sample. Pass pre-holdout dates to describe development
@@ -148,7 +161,8 @@ def mean_daily_feature_ics(frame: pd.DataFrame, dates: pd.DatetimeIndex) -> dict
     """
     allowed = set(pd.DatetimeIndex(dates))
     subset = frame[frame["date"].isin(allowed)]
-    return {column: _mean_daily_spearman(subset, column) for column in FEATURE_COLUMNS}
+    chosen = columns or [column for column in FEATURE_COLUMNS if column in subset.columns]
+    return {column: _mean_daily_spearman(subset, column) for column in chosen}
 
 
 def _mean_daily_spearman(scores: pd.DataFrame, column: str) -> float:

@@ -6,6 +6,7 @@ import pandas as pd
 
 from ..backtest.panel import PricePanel
 from .features import price_features
+from .fundamentals import attach_fundamentals
 from .labels import forward_open_return
 
 
@@ -15,6 +16,8 @@ def build_learning_frame(
     horizon: int,
     benchmark: str = "SPY",
     round_trip_cost_bps: float = 12.0,
+    member_on=None,
+    filings: pd.DataFrame | None = None,
 ) -> pd.DataFrame:
     """One row per ticker and decision date.
 
@@ -34,6 +37,7 @@ def build_learning_frame(
         features = price_features(panel.closes[ticker], panel.volumes[ticker], bench)
         features["fwd_gross"] = forward_open_return(panel.opens[ticker], horizon)
         features["fwd_net"] = features["fwd_gross"] - cost
+        features["close"] = panel.closes[ticker]
         features["ticker"] = ticker
         features["horizon"] = int(horizon)
         frames.append(features.reset_index().rename(columns={features.index.name or "index": "date"}))
@@ -44,6 +48,14 @@ def build_learning_frame(
     if "date" not in out.columns:
         out = out.rename(columns={"index": "date"})
     out["date"] = pd.to_datetime(out["date"])
+    if member_on is not None:
+        keep = [
+            member_on(ticker, when)
+            for ticker, when in zip(out["ticker"], out["date"])
+        ]
+        out = out.loc[keep].reset_index(drop=True)
+    if filings is not None:
+        out = attach_fundamentals(out, filings)
     return out
 
 

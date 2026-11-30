@@ -15,6 +15,8 @@ def price_features(
     close: pd.Series,
     volume: pd.Series,
     benchmark_close: pd.Series,
+    high: pd.Series | None = None,
+    low: pd.Series | None = None,
 ) -> pd.DataFrame:
     """Feature row for each session in ``close``.
 
@@ -42,7 +44,49 @@ def price_features(
     frame["bench_mom_63"] = bench / bench.shift(63) - 1.0
     frame["bench_vol_21"] = bench_returns.rolling(21).std()
     frame["bench_dd_63"] = bench / bench.rolling(63).max() - 1.0
+    if high is not None and low is not None:
+        high = high.reindex(close.index)
+        low = low.reindex(close.index)
+        prior_high = high.shift(1).rolling(20).max()
+        prior_low = low.shift(1).rolling(20).min()
+        frame["breakout_20"] = close / prior_high - 1.0
+        frame["breakdown_20"] = close / prior_low - 1.0
+        frame["volume_ratio_20"] = volume / volume.shift(1).rolling(20).mean()
+        frame["rsi_14"] = _rsi(close, 14)
+        atr = _atr(high, low, close, 14)
+        frame["atr_14"] = atr
+        frame["atr_rank_100"] = atr.rolling(100).rank(pct=True)
     return frame.replace([np.inf, -np.inf], np.nan)
+
+
+def _rsi(close: pd.Series, window: int) -> pd.Series:
+    delta = close.diff()
+    gain = delta.clip(lower=0).rolling(window).mean()
+    loss = (-delta.clip(upper=0)).rolling(window).mean()
+    relative = gain / loss.replace(0, np.nan)
+    rsi = 100 - (100 / (1 + relative))
+    rsi = rsi.mask((loss == 0) & (gain > 0), 100.0)
+    rsi = rsi.mask((loss == 0) & (gain == 0), 50.0)
+    return rsi
+
+
+def _atr(high: pd.Series, low: pd.Series, close: pd.Series, window: int) -> pd.Series:
+    previous = close.shift(1)
+    true_range = pd.concat(
+        [(high - low), (high - previous).abs(), (low - previous).abs()],
+        axis=1,
+    ).max(axis=1)
+    return true_range.rolling(window).mean()
+
+
+DESK_FEATURE_COLUMNS = [
+    "breakout_20",
+    "breakdown_20",
+    "volume_ratio_20",
+    "rsi_14",
+    "atr_14",
+    "atr_rank_100",
+]
 
 
 FEATURE_COLUMNS = [
