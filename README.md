@@ -239,7 +239,15 @@ python -m src.research \
   --holdout-days 126
 ```
 
-The printed JSON is the result of that run. `docs/research-status.md` records one such run and lists the phases that are not built yet, including scheduled retraining, model promotion, and any broker connection.
+The printed JSON is the result of that run. `docs/research-status.md` records the runs and lists the phases that are not built yet, including scheduled retraining, model promotion, and any broker connection.
+
+A wider test uses point-in-time S&P 500 membership and filing-dated SEC fundamentals:
+
+```bash
+python -m src.research --pit-sectors --start 2016-01-01 --end 2026-11-21 --holdout-days 126
+```
+
+The membership cache is `data/universe/sp500_membership.csv`. On each date the study keeps only names that were in the index that day, then further limits the model run to current Information Technology, Financials, and Health Care names because removed companies have no sector in the source table. That limit is a survivor bias and is counted in the status note.
 
 ## Getting Started
 ```bash

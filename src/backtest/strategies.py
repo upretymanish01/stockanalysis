@@ -79,6 +79,67 @@ class BuyAndHold:
         return pd.Series({self.ticker: 1.0})
 
 
+class ScoreBookStrategy:
+    """Hold the top names from a precomputed score known on or before the close.
+
+    The score table is an input. This strategy does not compute labels and will
+    not read a score dated after the decision.
+    """
+
+    warmup = 0
+
+    def __init__(self, scores: pd.DataFrame, top_n: int = 20, min_score: float = 0.0, name: str = "scorebook"):
+        book = scores.copy()
+        book["date"] = pd.to_datetime(book["date"]).dt.normalize()
+        self.book = book.sort_values("date")
+        self.top_n = int(top_n)
+        self.min_score = float(min_score)
+        self.name = name
+        self.params = {"top_n": self.top_n, "min_score": self.min_score}
+
+    def target_weights(self, as_of: pd.Timestamp, history: PricePanel) -> pd.Series:
+        stamp = pd.Timestamp(as_of).normalize()
+        known = self.book[self.book["date"] <= stamp]
+        if known.empty:
+            return pd.Series(dtype=float)
+        day = known[known["date"] == known["date"].max()]
+        day = day[day["score"] > self.min_score]
+        day = day[day["ticker"].isin(history.closes.columns)]
+        day = day.sort_values("score", ascending=False).head(self.top_n)
+        if day.empty:
+            return pd.Series(dtype=float)
+        names = day["ticker"].tolist()
+        return pd.Series(1.0 / len(names), index=names)
+
+
+class MembershipConstrained:
+    """Drop any name the inner strategy picked that was not a member that day."""
+
+    def __init__(self, inner, is_member, name: Optional[str] = None):
+        self.inner = inner
+        self.is_member = is_member
+        self.name = name or getattr(inner, "name", "pit")
+        self.warmup = int(getattr(inner, "warmup", 0))
+        self.params = dict(getattr(inner, "params", {}) or {})
+        self.params["point_in_time_membership"] = True
+
+    def target_weights(self, as_of: pd.Timestamp, history: PricePanel) -> pd.Series:
+        weights = self.inner.target_weights(as_of, history)
+        if weights is None or len(weights) == 0:
+            return pd.Series(dtype=float)
+        keep = [ticker for ticker in weights.index if self.is_member(str(ticker), as_of)]
+        if not keep:
+            return pd.Series(dtype=float)
+        kept = weights.loc[keep].astype(float)
+        kept = kept[kept > 0]
+        if kept.empty:
+            return pd.Series(dtype=float)
+        total = float(kept.sum())
+        if total > 0:
+            kept = kept / total
+        return kept
+
+
 class Cash:
     name = "cash"
     warmup = 0
