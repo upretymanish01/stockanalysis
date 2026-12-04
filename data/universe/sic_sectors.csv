@@ -1,0 +1,361 @@
+ticker,cik,sic,sic_description,sector,security_name,matched_name,source,fetched_on,status
+AA,0001675149,3350,,Materials,Alcoa,Alcoa Corp  (AA)  (CIK 0001675149),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AAL,0000006201,4512,,Industrials,American Airlines Group,American Airlines Group Inc.  (AAL)  (CIK 0000006201),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AAP,0001158449,5531,,Consumer Discretionary,Advance Auto Parts,ADVANCE AUTO PARTS INC  (AAP)  (CIK 0001158449),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ABK,0000874501,6351,,Financials,Ambac Financial,AMBAC FINANCIAL GROUP INC  (AMBC)  (CIK 0000874501),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ABMD,0000815094,3841,,Health Care,Abiomed,ABIOMED INC  (CIK 0000815094),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ABS,,,,,Albertsons,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+ACAS,,,,,American Capital,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+ACE,0000020171,6331,,Financials,Chubb,CHUBB CORP  (CIK 0000020171),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ADCT,0001771910,2834,,Health Care,ADC Telecommunications,ADC Therapeutics SA  (ADCT)  (CIK 0001771910),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ADS,0001101215,7389,,Industrials,Alliance Data Systems,ALLIANCE DATA SYSTEMS CORP  (BFH)  (CIK 0001101215),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ADT,0001703056,7381,,Industrials,ADT,ADT Inc.  (ADT)  (CIK 0001703056),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AET,,,,,Aetna,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+AGN,0000850693,2834,,Health Care,Allergan,ALLERGAN INC  (CIK 0000850693),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AIV,0000922864,6798,,Real Estate,Aimco,APARTMENT INVESTMENT & MANAGEMENT CO  (AIV)  (CIK 0000922864),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AKS,0000918160,3312,,Materials,AK Steel,AK STEEL HOLDING CORP  (CIK 0000918160),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ALK,0000766421,4512,,Industrials,Alaska Air Group,ALASKA AIR GROUP INC  (ALK)  (CIK 0000766421),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ALTR,0001701732,7372,,Information Technology,Altera,Altair Engineering Inc.  (ALTR)  (CIK 0001701732),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ALXN,0000899866,2834,,Health Care,Alexion Pharmaceuticals,ALEXION PHARMACEUTICALS INC  (CIK 0000899866),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AMG,0001004434,6282,,Financials,Affiliated Managers Group,"AFFILIATED MANAGERS GROUP, INC.  (AMG, MGR, MGRB, MGRD, MGRE)  (CIK 0001004434)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AMTM,0002011286,7389,,Industrials,Amentum,"Amentum Holdings, Inc.  (AMTM)  (CIK 0002011286)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AN,0000350698,5500,,Consumer Discretionary,AutoNation,"AUTONATION, INC.  (AN)  (CIK 0000350698)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ANDV,0000050104,2911,,Energy,Andeavor,ANDEAVOR  (CIK 0000050104),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ANF,0001018840,5651,,Consumer Discretionary,Abercrombie & Fitch,ABERCROMBIE & FITCH CO /DE/  (ANF)  (CIK 0001018840),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ANR,,,,,Alpha Natural Resources,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+ANSS,0001013462,7372,,Information Technology,Ansys,ANSYS INC  (ANSS)  (CIK 0001013462),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+APC,0000773910,1311,,Energy,Anadarko Petroleum,ANADARKO PETROLEUM CORP  (CIK 0000773910),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+APOL,0000929887,8200,,Consumer Discretionary,Apollo Education Group,APOLLO EDUCATION GROUP INC  (CIK 0000929887),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ARG,,,,,Airgas,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+ARNC,,,,,Arconic,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+ATI,0001018963,3317,,Materials,Allegheny Technologies,ALLEGHENY TECHNOLOGIES INC  (ATI)  (CIK 0001018963),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ATVI,0000718877,7372,,Information Technology,Activision Blizzard,"Activision Blizzard, Inc.  (CIK 0000718877)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AV,0001116521,3661,,Information Technology,Avaya,AVAYA INC  (CIK 0001116521),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AVB,0000915912,6798,,Real Estate,AvalonBay Communities,AVALONBAY COMMUNITIES INC  (AVB)  (CIK 0000915912),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AVP,0000008868,2844,,Materials,Avon Products,AVON PRODUCTS INC  (CIK 0000008868),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AYE,0000003673,4911,,Utilities,Allegheny Energy,ALLEGHENY ENERGY INC  (CIK 0000003673),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+AYI,0001144215,5160,,Consumer Staples,Acuity Brands,ACUITY BRANDS INC  (AYI)  (CIK 0001144215),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BBBY,0001130713,5961,,Consumer Discretionary,Bed Bath & Beyond,"BED BATH & BEYOND, INC.  (BBBY, BBBY-WT)  (CIK 0001130713)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BBWI,0000701985,5621,,Consumer Discretionary,"Bath & Body Works, Inc.","Bath & Body Works, Inc.  (BBWI)  (CIK 0000701985)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BC,0000014930,3510,,Industrials,Brunswick,"BRUNSWICK CORP  (BC, BC-PA, BC-PB, BC-PC)  (CIK 0000014930)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BCR,,,,,CR Bard,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+BEAM,0001745999,2836,,Health Care,Suntory Global Spirits,Beam Therapeutics Inc.  (BEAM)  (CIK 0001745999),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BHF,0001685040,6311,,Financials,Brighthouse Financial,"Brighthouse Financial, Inc.  (BHF, BHFAL, BHFAM, BHFAN, BHFAO, BHFAP)  (CIK 0001685040)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BHI,0000808362,3533,,Industrials,Baker Hughes,BAKER HUGHES INC  (CIK 0000808362),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BIG,0000768835,5331,,Consumer Discretionary,Big Lots,BIG LOTS INC  (BIG)  (CIK 0000768835),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BIO,0000012208,3826,,Health Care,Bio-Rad Laboratories,"BIO RAD LABORATORIES INC  (BIO, BIO-B)  (CIK 0000012208)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BJS,0000864328,1389,,Energy,BJ Services,BJ SERVICES CO  (CIK 0000864328),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BLDR,0001316835,5211,,Consumer Discretionary,Builders FirstSource,"Builders FirstSource, Inc.  (BLDR)  (CIK 0001316835)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BMC,0000835729,7372,,Information Technology,BMC Software,BMC SOFTWARE INC  (CIK 0000835729),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BMS,0000011199,2670,,Materials,Bemis,BEMIS CO INC  (CIK 0000011199),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BRCM,,,,,Broadcom Corporation,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+BS,0000011860,3312,,Materials,Bethlehem Steel,BETHLEHEM STEEL CORP /DE/  (CIK 0000011860),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BTU,0001064728,1221,,Materials,Peabody Energy,PEABODY ENERGY CORP  (BTU)  (CIK 0001064728),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BWA,0000908255,3714,,Consumer Discretionary,BorgWarner,BORGWARNER INC  (BWA)  (CIK 0000908255),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+BXLT,0001620546,2834,,Health Care,Baxalta,Baxalta Inc  (CIK 0001620546),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CA,,,,,CA Technologies,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+CAG,0000023217,2000,,Consumer Staples,Conagra Brands,CONAGRA BRANDS INC.  (CAG)  (CIK 0000023217),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CAM,0000941548,3533,,Industrials,Cameron International,CAMERON INTERNATIONAL CORP  (CIK 0000941548),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CBE,0001141982,3640,,Industrials,Cooper Industries,Cooper Industries plc  (CIK 0001141982),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CCE,,,,,Coca-Cola Enterprises,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+CCK,0001219601,3411,,Industrials,Crown Holdings,CROWN HOLDINGS INC  (CCK)  (CIK 0001219601),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CE,0001306830,2820,,Materials,Celanese,Celanese CORP  (CE)  (CIK 0001306830),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CELG,0000816284,2834,,Health Care,Celgene,CELGENE CORP /DE/  (CIK 0000816284),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CEPH,0000873364,2834,,Health Care,Cephalon,CEPHALON INC  (CIK 0000873364),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CERN,0000804753,7373,,Information Technology,Cerner,CERNER Corp  (CIK 0000804753),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CFC,0000025191,6035,,Financials,Countrywide Financial Corp,COUNTRYWIDE FINANCIAL CORP  (CIK 0000025191),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CFN,0001457543,3841,,Health Care,Carefusion,CareFusion Corp  (CIK 0001457543),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CHK,0000895126,1311,,Energy,Chesapeake Energy,"CHESAPEAKE ENERGY CORP  (CHK, CHKEL, CHKEW, CHKEZ)  (CIK 0000895126)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CLF,0000764065,1000,,Materials,Cliffs Natural Resources,CLIFFS NATURAL RESOURCES INC.  (CLF)  (CIK 0000764065),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CMA,0000028412,6021,,Financials,Comerica,COMERICA INC /NEW/  (CMA)  (CIK 0000028412),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CMCSK,,,,,Comcast Series K,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+CNX,0001070412,1220,,Materials,Consol Energy,CONSOL ENERGY INC  (CNX)  (CIK 0001070412),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+COL,0001137411,3728,,Consumer Discretionary,Rockwell Collins,ROCKWELL COLLINS INC  (CIK 0001137411),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+COTY,0001024305,2844,,Materials,Coty,COTY INC.  (COTY)  (CIK 0001024305),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+COV,0001385187,3841,,Health Care,Covidien,Covidien plc  (CIK 0001385187),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CPB,0000016732,2000,,Consumer Staples,Campbell's,CAMPBELL SOUP CO  (CPB)  (CIK 0000016732),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CPGX,0001629995,4922,,Utilities,Columbia Pipeline Group,"Columbia Pipeline Group, Inc.  (CIK 0001629995)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CPRI,0001530721,3100,,Consumer Discretionary,Capri Holdings,Capri Holdings Ltd  (CPRI)  (CIK 0001530721),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CPWR,0000827099,4931,,Utilities,Compuware,Ocean Thermal Energy Corp  (CPWR)  (CIK 0000827099),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CSC,0000023082,7373,,Information Technology,Computer Sciences Corporation,COMPUTER SCIENCES CORP  (CIK 0000023082),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CSRA,,,,,CSRA,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+CTLT,0001596783,2834,,Health Care,Catalent,"Catalent, Inc.  (CTLT)  (CIK 0001596783)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CTRA,0000858470,1311,,Energy,Coterra Energy,Coterra Energy Inc.  (CTRA)  (CIK 0000858470),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CTVA,0001755672,0100,,Consumer Staples,Corteva,"Corteva, Inc.  (CTVA)  (CIK 0001755672)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CTX,,,,,Centex Corp.,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+CTXS,0000877890,7372,,Information Technology,Citrix Systems,CITRIX SYSTEMS INC  (CIK 0000877890),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CVC,,,,,Cablevision Systems,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+CVG,0001062047,7373,,Information Technology,Convergys,CONVERGYS CORP  (CIK 0001062047),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CVH,0001054833,6324,,Financials,Coventry Health Care,COVENTRY HEALTH CARE INC  (CIK 0001054833),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CXO,0001358071,1311,,Energy,Concho Resources,CONCHO RESOURCES INC  (CIK 0001358071),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+CZR,0001590895,7011,,Consumer Discretionary,Caesars Entertainment,"Caesars Entertainment, Inc.  (CZR)  (CIK 0001590895)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DAY,0001725057,7372,,Information Technology,Dayforce,"Dayforce, Inc.  (DAY)  (CIK 0001725057)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DF,0000931336,2024,,Consumer Staples,Dean Foods,DEAN FOODS CO  (CIK 0000931336),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DFS,0001393612,6141,,Financials,Discover Financial,Discover Financial Services  (DFS)  (CIK 0001393612),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DISCA,0001437107,4841,,Communication Services,"Discovery, Inc.","Discovery, Inc.  (WBD)  (CIK 0001437107)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DISCK,0001437107,4841,,Communication Services,"Discovery, Inc.","Discovery, Inc.  (WBD)  (CIK 0001437107)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DISH,0001001082,4841,,Communication Services,Dish Network,DISH Network CORP  (CIK 0001001082),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DJ,0000029924,2711,,Communication Services,Dow Jones,DOW JONES & CO INC  (CIK 0000029924),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DNB,0001799208,7320,,Consumer Discretionary,Dun & Bradstreet,"Dun & Bradstreet Holdings, Inc.  (DNB)  (CIK 0001799208)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DNR,0000945764,1311,,Energy,Denbury Resources,DENBURY RESOURCES INC  (CIK 0000945764),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DO,0000949039,1381,,Energy,Diamond Offshore Drilling,"DIAMOND OFFSHORE DRILLING INC  (DO, DODRW)  (CIK 0000949039)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DPS,0001418135,2080,,Consumer Staples,Dr Pepper Snapple Group,"Dr Pepper Snapple Group, Inc.  (KDP)  (CIK 0001418135)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DRE,,,,,Duke Realty,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+DTV,0001465112,4899,,Communication Services,DirecTV,DIRECTV  (CIK 0001465112),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DV,0001819928,7370,,Information Technology,DeVry,"DoubleVerify Holdings, Inc.  (DV)  (CIK 0001819928)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DWDP,,,,,DuPont,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+DXC,0001688568,7374,,Information Technology,DXC Technology,DXC Technology Co  (DXC)  (CIK 0001688568),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+DYN,0001818794,2834,,Health Care,Dynegy,"Dyne Therapeutics, Inc.  (DYN)  (CIK 0001818794)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+EA,0000712515,7372,,Information Technology,Electronic Arts,ELECTRONIC ARTS INC.  (EA)  (CIK 0000712515),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+EK,0000031235,3861,,Consumer Discretionary,Eastman Kodak,EASTMAN KODAK CO  (KODK)  (CIK 0000031235),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+EMC,,,,,EMC Corporation,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+EMN,0000915389,2821,,Materials,Eastman Chemical Co.,EASTMAN CHEMICAL CO  (EMN)  (CIK 0000915389),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ENDP,0001593034,2834,,Health Care,Endo International,Endo International plc  (CIK 0001593034),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ENPH,0001463101,3674,,Information Technology,Enphase Energy,"Enphase Energy, Inc.  (ENPH)  (CIK 0001463101)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+EP,,,,,El Paso Corporation,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+EPAM,0001352010,7371,,Information Technology,EPAM Systems,"EPAM Systems, Inc.  (EPAM)  (CIK 0001352010)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ESRX,0000885721,5912,,Consumer Discretionary,Express Scripts,EXPRESS SCRIPTS INC  (CIK 0000885721),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ESV,0000314808,1381,,Energy,Ensco,"Ensco plc  (VAL, VAL-WT)  (CIK 0000314808)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ETFC,0001015780,6035,,Financials,E-Trade,E TRADE FINANCIAL CORP  (CIK 0001015780),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ETSY,0001370637,7389,,Industrials,Etsy,ETSY INC  (ETSY)  (CIK 0001370637),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+EVHC,,,,,Envision Healthcare,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+FBHS,0001519751,1520,,Industrials,Fortune Brands Home & Security,"Fortune Brands Home & Security, Inc.  (FBIN)  (CIK 0001519751)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FDC,0000883980,7374,,Information Technology,First Data,FIRST DATA CORP  (CIK 0000883980),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FDO,0000034408,5331,,Consumer Discretionary,Family Dollar,FAMILY DOLLAR STORES INC  (CIK 0000034408),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FHN,0000036966,6021,,Financials,First Horizon,"FIRST HORIZON CORP  (FHN, FHN-PB, FHN-PC, FHN-PE, FHN-PF)  (CIK 0000036966)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FII,0001056288,6770,,Financials,Federated Investors,FEDERATED INVESTORS INC /PA/  (FHI)  (CIK 0001056288),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FL,0000850209,5661,,Consumer Discretionary,Foot Locker,"FOOT LOCKER, INC.  (FL)  (CIK 0000850209)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FLIR,0000354908,3812,,Information Technology,FLIR Systems,FLIR SYSTEMS INC  (CIK 0000354908),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FLR,0001124198,1600,,Industrials,Fluor Corporation,FLUOR CORP  (FLR)  (CIK 0001124198),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FLS,0000030625,3561,,Industrials,Flowserve,FLOWSERVE CORP  (FLS)  (CIK 0000030625),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FMC,0000037785,2800,,Materials,FMC Corporation,FMC CORP  (FMC)  (CIK 0000037785),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FNM,,,,,Fannie Mae,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+FOSL,0000883569,3873,,Consumer Discretionary,Fossil Group,"Fossil Group, Inc.  (FOSL, FOSLL)  (CIK 0000883569)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FRC,,,,,First Republic Bank,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+FRE,,,,,Freddie Mac,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+FRX,0000038074,2834,,Health Care,Forest Laboratories,FOREST LABORATORIES INC  (CIK 0000038074),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FTI,0001681459,3533,,Industrials,TechnipFMC,TechnipFMC plc  (FTI)  (CIK 0001681459),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+FTR,0000020520,4813,,Communication Services,Frontier Communications,FRONTIER COMMUNICATIONS CORP  (FYBR)  (CIK 0000020520),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GAS,0001004155,4924,,Utilities,AGL Resources,AGL RESOURCES INC  (CIK 0001004155),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GENZ,0000732485,2836,,Health Care,Genzyme,GENZYME CORP  (CIK 0000732485),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GGP,0001496048,6798,,Real Estate,GGP Inc.,GGP Inc.  (CIK 0001496048),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GHC,0000104889,8200,,Consumer Discretionary,Graham Holdings,Graham Holdings Co  (GHC)  (CIK 0000104889),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GLK,0000043362,2890,,Materials,Great Lakes Chemical,GREAT LAKES CHEMICAL CORP  (CIK 0000043362),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GMCR,0000909954,2090,,Consumer Staples,Keurig Green Mountain,"KEURIG GREEN MOUNTAIN, INC.  (CIK 0000909954)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GME,0001326380,5734,,Consumer Discretionary,GameStop,GameStop Corp.  (GME)  (CIK 0001326380),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GNW,0001276520,6311,,Financials,Genworth Financial,GENWORTH FINANCIAL INC  (GNW)  (CIK 0001276520),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GPS,,,,,Gap,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+GR,0000042542,3760,,Consumer Discretionary,Goodrich Corporation,GOODRICH CORP  (CIK 0000042542),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GRA,0001045309,2800,,Materials,WR Grace,W R GRACE & CO  (CIK 0001045309),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+GRN,,,,,General Re,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+GT,0000042582,3011,,Consumer Discretionary,The Goodyear Tire & Rubber Company,GOODYEAR TIRE & RUBBER CO /OH/  (GT)  (CIK 0000042582),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HAR,0000800459,3651,,Consumer Discretionary,Harman International,HARMAN INTERNATIONAL INDUSTRIES INC /DE/  (CIK 0000800459),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HBI,0001359841,5600,,Consumer Discretionary,Hanesbrands,Hanesbrands Inc.  (HBI)  (CIK 0001359841),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HCBK,0000921847,6036,,Financials,Hudson City Bancorp,HUDSON CITY BANCORP INC  (CIK 0000921847),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HES,0000004447,2911,,Energy,Hess Corporation,HESS CORP  (HES)  (CIK 0000004447),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HFC,0000048039,2911,,Energy,HollyFrontier,HollyFrontier Corp  (CIK 0000048039),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HNG,,,,,Houston Natural Gas,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+HNZ,,,,,Heinz,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+HOG,0000793952,3751,,Consumer Discretionary,Harley-Davidson,"HARLEY-DAVIDSON, INC.  (HOG)  (CIK 0000793952)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HOLX,0000859737,3844,,Health Care,Hologic,HOLOGIC INC  (HOLX)  (CIK 0000859737),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HOT,,,,,Starwood Hotels and Resorts,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+HP,0000046765,1381,,Energy,Helmerich & Payne,HELMERICH & PAYNE INC  (HP)  (CIK 0000046765),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HPH,0000801898,3532,,Industrials,Harnischfeger Industries,HARNISCHFEGER INDUSTRIES INC  (CIK 0000801898),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HRB,0000012659,7200,,Consumer Discretionary,H&R Block,H&R BLOCK INC  (HRB)  (CIK 0000012659),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+HSP,0001274057,2834,,Health Care,Hospira,HOSPIRA INC  (CIK 0001274057),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+IGT,0000353944,3990,,Industrials,International Game Technology,INTERNATIONAL GAME TECHNOLOGY  (CIK 0000353944),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+INFO,0001598014,7370,,Information Technology,IHS Markit,IHS Markit Ltd.  (CIK 0001598014),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+IPG,0000051644,7311,,Consumer Discretionary,Interpublic Group,"INTERPUBLIC GROUP OF COMPANIES, INC.  (IPG)  (CIK 0000051644)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+IPGP,0001111928,3674,,Information Technology,IPG Photonics,IPG PHOTONICS CORP  (IPGP)  (CIK 0001111928),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ITT,0000216228,3561,,Industrials,ITT,ITT CORP  (ITT)  (CIK 0000216228),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+JCP,,,,,JCPenney,,EDGAR full-text search,2026-12-04,search_failed:HTTP Error 500: Internal Server Error
+JDSU,0000912093,3674,,Information Technology,JDS Uniphase,JDS UNIPHASE CORP /CA/  (VIAV)  (CIK 0000912093),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+JEF,0000096223,6211,,Financials,Jefferies Financial Group,Jefferies Financial Group Inc.  (JEF)  (CIK 0000096223),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+JNPR,0001043604,3576,,Information Technology,Juniper Networks,JUNIPER NETWORKS INC  (JNPR)  (CIK 0001043604),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+JNS,0001065865,6199,,Financials,Janus Capital Group,JANUS CAPITAL GROUP INC  (CIK 0001065865),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+JNY,0000874016,2330,,Consumer Discretionary,Jones Apparel Group,JONES APPAREL GROUP INC  (CIK 0000874016),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+JOY,0000801898,3532,,Industrials,Joy Global,JOY GLOBAL INC  (CIK 0000801898),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+JWN,0000072333,5651,,Consumer Discretionary,Nordstrom,NORDSTROM INC  (JWN)  (CIK 0000072333),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+K,0000055067,2040,,Consumer Staples,Kellanova,KELLANOVA  (K)  (CIK 0000055067),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+KBH,0000795266,1531,,Industrials,KB Home,KB HOME  (KBH)  (CIK 0000795266),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+KFT,0001103982,2000,,Consumer Staples,Kraft Foods,KRAFT FOODS INC  (MDLZ)  (CIK 0001103982),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+KG,0001047699,2834,,Health Care,King Pharmaceuticals,KING PHARMACEUTICALS INC  (CIK 0001047699),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+KMX,0001170010,5500,,Consumer Discretionary,CarMax,CARMAX INC  (KMX)  (CIK 0001170010),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+KRFT,0001103982,2000,,Consumer Staples,Kraft Foods,KRAFT FOODS INC  (MDLZ)  (CIK 0001103982),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+KSE,0001062379,4924,,Utilities,KeySpan,KEYSPAN CORP  (CIK 0001062379),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+KSS,0000885639,5311,,Consumer Discretionary,Kohl's,KOHLS CORPORATION  (KSS)  (CIK 0000885639),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+KSU,0000054480,4011,,Industrials,Kansas City Southern,KANSAS CITY SOUTHERN  (CIK 0000054480),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+KVUE,0001944048,2844,,Materials,Kenvue,Kenvue Inc.  (KVUE)  (CIK 0001944048),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LDW,0000737874,4100,,Industrials,Laidlaw,LAIDLAW INTERNATIONAL INC  (CIK 0000737874),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LEG,0000058492,2510,,Materials,Leggett & Platt,LEGGETT & PLATT INC  (LEG)  (CIK 0000058492),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LEH,0000728586,6211,,Financials,Lehman Brothers,LEHMAN BROTHERS INC//  (CIK 0000728586),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LIFE,0001073431,2836,,Health Care,Life Technologies,Life Technologies Corp  (CIK 0001073431),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LKQ,0001065696,5010,,Industrials,LKQ Corporation,LKQ CORP  (LKQ)  (CIK 0001065696),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LLL,0001039101,3663,,Information Technology,L3 Technologies,"L3 TECHNOLOGIES, INC.  (CIK 0001039101)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LLTC,0000791907,3674,,Information Technology,Linear Technology,LINEAR TECHNOLOGY CORP /CA/  (CIK 0000791907),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LM,0000704051,6282,,Financials,Legg Mason,"LEGG MASON, INC.  (CIK 0000704051)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LNC,0000059558,6311,,Financials,Lincoln National Corporation,"LINCOLN NATIONAL CORP  (LNC, LNC-PD)  (CIK 0000059558)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LO,,,,,Lorillard Tobacco Company,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+LSI,,,,,LSI Corporation,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+LUMN,0000018926,4813,,Communication Services,Lumen Technologies,"Lumen Technologies, Inc.  (LUMN)  (CIK 0000018926)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LVLT,0000794323,4813,,Communication Services,Level 3 Communications,LEVEL 3 COMMUNICATIONS INC  (CIK 0000794323),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LW,0001679273,2030,,Consumer Staples,Lamb Weston,"Lamb Weston Holdings, Inc.  (LW)  (CIK 0001679273)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+LXK,0001001288,3570,,Information Technology,Lexmark,LEXMARK INTERNATIONAL INC /KY/  (CIK 0001001288),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+M,0000794367,5311,,Consumer Discretionary,Macy's,"Macy's, Inc.  (M)  (CIK 0000794367)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MAC,0000912242,6798,,Real Estate,Macerich,MACERICH CO  (MAC)  (CIK 0000912242),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MAT,0000063276,3942,,Consumer Discretionary,Mattel,MATTEL INC /DE/  (MAT)  (CIK 0000063276),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MBC,0001941365,2511,,Materials,MasterBrand,"MasterBrand, Inc.  (MBC)  (CIK 0001941365)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MBI,0000814585,6351,,Financials,MBIA,MBIA INC  (MBI)  (CIK 0000814585),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MDP,0000065011,2721,,Communication Services,Meredith Corp,MEREDITH CORP  (CIK 0000065011),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MEE,0000037748,1220,,Materials,Massey Energy,MASSEY ENERGY CO  (CIK 0000037748),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MFE,,,,,McAfee,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+MHK,0000851968,2273,,Consumer Discretionary,Mohawk Industries,MOHAWK INDUSTRIES INC  (MHK)  (CIK 0000851968),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MHS,0001170650,5912,,Consumer Discretionary,Medco Health Solutions,MEDCO HEALTH SOLUTIONS INC  (CIK 0001170650),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MI,0001399315,6022,,Financials,Marshall & Ilsley,MARSHALL & ILSLEY CORP  (CIK 0001399315),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MIL,0000066479,3826,,Health Care,Millipore,MILLIPORE CORP  (CIK 0000066479),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MJN,0001452575,2000,,Consumer Staples,Mead Johnson,Mead Johnson Nutrition Co  (CIK 0001452575),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MKTX,0001278021,6211,,Financials,MarketAxess,MARKETAXESS HOLDINGS INC  (MKTX)  (CIK 0001278021),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MMI,0001578732,6531,,Real Estate,Motorola Mobility,"Marcus & Millichap, Inc.  (MMI)  (CIK 0001578732)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MNK,0001567892,2834,,Health Care,Mallinckrodt,Mallinckrodt plc  (CIK 0001567892),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MOH,0001179929,6324,,Financials,Molina Healthcare,"MOLINA HEALTHCARE, INC.  (MOH)  (CIK 0001179929)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MOLX,0000067472,3678,,Information Technology,Molex,MOLEX INC  (CIK 0000067472),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MON,0001110783,2870,,Materials,Monsanto,MONSANTO CO /NEW/  (CIK 0001110783),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MRO,0000101778,2911,,Energy,Marathon Oil,MARATHON OIL CORP  (MRO)  (CIK 0000101778),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MTCH,0000891103,7370,,Information Technology,Match Group,"Match Group, Inc.  (MTCH)  (CIK 0000891103)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MUR,0000717423,1311,,Energy,Murphy Oil,MURPHY OIL CORP  (MUR)  (CIK 0000717423),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MWW,0001020416,7363,,Consumer Discretionary,Monster Worldwide,MONSTER WORLDWIDE INC  (CIK 0001020416),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+MXIM,0000743316,3674,,Information Technology,Maxim Integrated,MAXIM INTEGRATED PRODUCTS INC  (CIK 0000743316),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NAVI,0001593538,6211,,Financials,Navient,"NAVIENT CORP  (JSM, NAVI)  (CIK 0001593538)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NBL,0000072207,1311,,Energy,Noble Energy,NOBLE ENERGY INC  (CIK 0000072207),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NBR,0001163739,1381,,Energy,Nabors Industries,"NABORS INDUSTRIES LTD  (NBR, NBRWF)  (CIK 0001163739)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NCR,,,,,NCR Corporation,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+NE,0001895262,1381,,Energy,Noble Corporation,"Noble Corp plc  (NE, NBLWF, NE-WT, NE-WTA)  (CIK 0001895262)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NFX,0000912750,1311,,Energy,Newfield Exploration,NEWFIELD EXPLORATION CO /DE/  (CIK 0000912750),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NKTR,0000906709,2834,,Health Care,Nektar Therapeutics,NEKTAR THERAPEUTICS  (NKTR)  (CIK 0000906709),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NLSN,0001492633,7389,,Industrials,Nielsen Holdings,Nielsen Holdings N.V.  (CIK 0001492633),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NOV,0001021860,3533,,Industrials,Nov,NOV Inc.  (NOV)  (CIK 0001021860),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NOVL,0000758004,7372,,Information Technology,Novell,NOVELL INC  (CIK 0000758004),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NSM,0000070530,3674,,Information Technology,National Semiconductor,NATIONAL SEMICONDUCTOR CORP  (CIK 0000070530),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NVLS,0000836106,3559,,Industrials,Novellus Systems,NOVELLUS SYSTEMS INC  (CIK 0000836106),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NWL,0000814453,3089,,Consumer Discretionary,Newell Brands,NEWELL BRANDS INC.  (NWL)  (CIK 0000814453),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NYT,0000071691,2711,,Communication Services,The New York Times Company,NEW YORK TIMES CO  (NYT)  (CIK 0000071691),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+NYX,0001368007,6200,,Financials,NYSE Euronext,"NYSE Euronext, Inc.  (CIK 0001368007)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ODP,0000800240,5940,,Consumer Discretionary,Office Depot,OFFICE DEPOT INC  (ODP)  (CIK 0000800240),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+OGN,0001821825,2834,,Health Care,Organon & Co.,Organon & Co.  (OGN)  (CIK 0001821825),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+OI,0000812074,3221,,Materials,Owens-Illinois,OWENS ILLINOIS INC /DE/  (OI)  (CIK 0000812074),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+OMX,0000012978,5110,,Industrials,OfficeMax,OFFICEMAX INC  (CIK 0000012978),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PAYC,0001590955,7372,,Information Technology,Paycom,"Paycom Software, Inc.  (PAYC)  (CIK 0001590955)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PBCT,0001378946,6035,,Financials,People's United Financial,"People's United Financial, Inc.  (CIK 0001378946)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PBI,0000078814,3579,,Information Technology,Pitney Bowes,"PITNEY BOWES INC /DE/  (PBI, PBI-PB)  (CIK 0000078814)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PCL,0000849213,6798,,Real Estate,Plum Creek Timber,PLUM CREEK TIMBER CO INC  (CIK 0000849213),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PCP,,,,,Precision Castparts Corporation,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+PCS,,,,,MetroPCS,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+PDCO,0000891024,5047,,Industrials,Patterson Companies,"PATTERSON COMPANIES, INC.  (PDCO)  (CIK 0000891024)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PENN,0000921738,7011,,Consumer Discretionary,Penn Entertainment,"PENN Entertainment, Inc.  (PENN)  (CIK 0000921738)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PETM,0000863157,5990,,Consumer Discretionary,PetSmart,PETSMART INC  (CIK 0000863157),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PGN,,,,,Progress Energy,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+PLL,0001728205,1400,,Materials,Pall Corporation,"Piedmont Lithium Inc.  (PLL, PLLTL)  (CIK 0001728205)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+POM,,,,,Pepco Holdings,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+POOL,0000945841,5090,,Industrials,Pool Corporation,POOL CORP  (POOL)  (CIK 0000945841),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PRGO,0001585364,2834,,Health Care,Perrigo,PERRIGO Co plc  (PRGO)  (CIK 0001585364),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PTV,0001089976,2673,,Materials,Pactiv,PACTIV CORP  (CIK 0001089976),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PVH,0000078239,2320,,Consumer Discretionary,PVH,PVH CORP. /DE/  (PVH)  (CIK 0000078239),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+PXD,0001038357,1311,,Energy,Pioneer Natural Resources,PIONEER NATURAL RESOURCES CO  (CIK 0001038357),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+QEP,0001108827,1311,,Energy,QEP Resources,"QEP RESOURCES, INC.  (CIK 0001108827)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+QRVO,0001604778,3674,,Information Technology,Qorvo,"Qorvo, Inc.  (QRVO)  (CIK 0001604778)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+QTRN,0000919623,8731,,Health Care,Quintiles Transnational,QUINTILES TRANSNATIONAL CORP  (CIK 0000919623),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+R,0000085961,7510,,Consumer Discretionary,Ryder System,RYDER SYSTEM INC  (R)  (CIK 0000085961),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RAD,0000084129,5912,,Consumer Discretionary,Rite Aid,RITE AID CORP  (RADCQ)  (CIK 0000084129),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RAI,0001275283,2111,,Consumer Staples,Reynolds American,REYNOLDS AMERICAN INC  (CIK 0001275283),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RDC,0000085408,1381,,Energy,Rowan Companies,ROWAN COMPANIES INC  (CIK 0000085408),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RHI,0000315213,7363,,Consumer Discretionary,Robert Half,ROBERT HALF INC.  (RHI)  (CIK 0000315213),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RHT,0001087423,7370,,Information Technology,Red Hat,RED HAT INC  (CIK 0001087423),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RIG,0001451505,1381,,Energy,Transocean,Transocean Ltd.  (RIG)  (CIK 0001451505),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RRC,0000315852,1311,,Energy,Range Resources,RANGE RESOURCES CORP  (RRC)  (CIK 0000315852),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RRD,0000029669,2750,,Industrials,RR Donnelley,RR Donnelley & Sons Co  (CIK 0000029669),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RSH,0000096289,5731,,Consumer Discretionary,RadioShack,RADIOSHACK CORP  (CIK 0000096289),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+RTN,,,,,Raytheon Company,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+RX,0001058083,7374,,Information Technology,IMS Health,IMS HEALTH INC  (CIK 0001058083),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+S,0000101830,4813,,Communication Services,Sprint Nextel,SPRINT NEXTEL CORP  (CIK 0000101830),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SAI,,,,,SAIC,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+SBL,0000278352,3577,,Information Technology,Symbol Technologies,SYMBOL TECHNOLOGIES INC  (CIK 0000278352),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SBNY,,,,,Signature Bank,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+SCG,,,,,SCANA,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+SE,0001373835,4923,,Utilities,Spectra Energy,Spectra Energy Corp.  (CIK 0001373835),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SEDG,0001419612,3674,,Information Technology,SolarEdge,"SOLAREDGE TECHNOLOGIES, INC.  (SEDG)  (CIK 0001419612)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SEE,0001012100,2670,,Materials,Sealed Air,SEALED AIR CORP/DE  (SEE)  (CIK 0001012100),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SGP,0000310158,2834,,Health Care,Schering-Plough,SCHERING PLOUGH CORP  (MRK)  (CIK 0000310158),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SHLD,0001310067,5311,,Consumer Discretionary,Sears Holdings,SEARS HOLDINGS CORP  (CIK 0001310067),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SIAL,0000090185,5160,,Consumer Staples,Sigma-Aldrich,SIGMA ALDRICH CORP  (CIK 0000090185),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SIG,0000832988,5944,,Consumer Discretionary,Signet Jewelers,SIGNET JEWELERS LTD  (SIG)  (CIK 0000832988),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SII,0000721083,2890,,Materials,Smith International,SMITH INTERNATIONAL INC  (CIK 0000721083),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SIVB,0000719739,6022,,Financials,SVB Financial Group,SVB FINANCIAL GROUP  (SIVBQ)  (CIK 0000719739),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SLE,0001621672,7373,,Information Technology,Sara Lee Corporation,"Super League Enterprise, Inc.  (SLE)  (CIK 0001621672)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SLG,0001040971,6798,,Real Estate,SL Green Realty,"SL GREEN REALTY CORP  (SLG, SLG-PI)  (CIK 0001040971)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SLM,0001032033,6141,,Financials,SLM Corporation,"SLM CORP  (SLM, SLMBP)  (CIK 0001032033)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SLR,0000835541,3672,,Information Technology,Solectron,SOLECTRON CORP  (CIK 0000835541),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SMS,,,,,Shared Medical Systems,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+SNI,0001430602,4841,,Communication Services,Scripps Networks Interactive,"Scripps Networks Interactive, Inc.  (CIK 0001430602)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SOLS,0002064953,2800,,Materials,Solstice Advanced Materials,Solstice Advanced Materials Inc.  (SOLS)  (CIK 0002064953),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SPLS,0000791519,5940,,Consumer Discretionary,Staples,STAPLES INC  (CIK 0000791519),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SRCL,0000861878,4955,,Industrials,Stericycle,STERICYCLE INC  (SRCL)  (CIK 0000861878),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+STI,0000750556,6021,,Financials,SunTrust Banks,SUNTRUST BANKS INC  (CIK 0000750556),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+STJ,0000203077,3845,,Health Care,St Jude Medical,ST JUDE MEDICAL INC  (CIK 0000203077),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+STR,0001949543,1311,,Energy,Questar,Sitio Royalties Corp.  (STR)  (CIK 0001949543),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SUN,0001552275,5172,,Consumer Staples,Sunoco,Sunoco LP  (SUN)  (CIK 0001552275),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SVU,0000095521,5141,,Consumer Staples,Supervalu,SUPERVALU INC  (CIK 0000095521),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SWN,0000007332,1311,,Energy,Southwestern Energy,SOUTHWESTERN ENERGY CO  (SWN)  (CIK 0000007332),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+SWY,0000086144,5411,,Consumer Staples,Safeway,SAFEWAY INC  (CIK 0000086144),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TAP,0000024545,2082,,Consumer Staples,Molson Coors,"MOLSON COORS BREWING CO  (TAP, TAP-A)  (CIK 0000024545)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TDC,0000816761,7372,,Information Technology,Teradata,TERADATA CORP /DE/  (TDC)  (CIK 0000816761),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TE,,,,,TECO Energy,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+TEG,,,,,Integrys Energy Group,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+TFCF,,,,,21st Century Fox,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+TFCFA,,,,,21st Century Fox,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+TFX,0000096943,3841,,Health Care,Teleflex,TELEFLEX INC  (TFX)  (CIK 0000096943),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TGNA,0000039899,4833,,Communication Services,Tegna,TEGNA INC  (TGNA)  (CIK 0000039899),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+THC,0000070318,8062,,Health Care,Tenet Healthcare,TENET HEALTHCARE CORP  (THC)  (CIK 0000070318),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TIE,0001011657,3341,,Materials,Titanium Metals,TITANIUM METALS CORP  (CIK 0001011657),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TIF,0000098246,5944,,Consumer Discretionary,Tiffany & Co,TIFFANY & CO  (CIK 0000098246),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TLAB,0000317771,3661,,Information Technology,Tellabs,TELLABS INC  (CIK 0000317771),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TMC,0001798562,1000,,Materials,Times Mirror,"TMC the metals Co Inc.  (TMC, TMCWW)  (CIK 0001798562)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TRB,0000726513,4833,,Communication Services,Tribune Media,TRIBUNE MEDIA CO  (CIK 0000726513),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TRIP,0001526520,7370,,Information Technology,TripAdvisor,"TripAdvisor, Inc.  (TRIP)  (CIK 0001526520)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TSG,0001597033,7370,,Information Technology,Sabre Corporation,Sabre Corp  (SABR)  (CIK 0001597033),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TSS,,,,,TSYS,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+TTD,0001671933,7370,,Information Technology,The Trade Desk,"Trade Desk, Inc.  (TTD)  (CIK 0001671933)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TWC,0001377013,4841,,Communication Services,Time Warner Cable,TIME WARNER CABLE INC.  (CIK 0001377013),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TWTR,0001418091,7370,,Information Technology,Twitter,"TWITTER, INC.  (CIK 0001418091)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TWX,0001105705,7812,,Communication Services,Time Warner,TIME WARNER INC  (CIK 0001105705),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+TYC,0000833444,7380,,Industrials,Tyco International,TYCO INTERNATIONAL LTD  (JCI)  (CIK 0000833444),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+UA,0001336917,2300,,Consumer Discretionary,Under Armour (Class C),"Under Armour, Inc.  (UA, UAA)  (CIK 0001336917)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+UAA,0001336917,2300,,Consumer Discretionary,Under Armour (Class A),"Under Armour, Inc.  (UA, UAA)  (CIK 0001336917)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+UNM,0000005513,6321,,Financials,Unum,"Unum Group  (UNM, UNMA)  (CIK 0000005513)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+URBN,0000912615,5651,,Consumer Discretionary,Urban Outfitters,URBAN OUTFITTERS INC  (URBN)  (CIK 0000912615),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+USL,0001405528,6221,,Financials,USLife,"United States 12 Month Oil Fund, LP  (USL)  (CIK 0001405528)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+VAR,0000203527,3845,,Health Care,Varian Medical Systems,VARIAN MEDICAL SYSTEMS INC  (CIK 0000203527),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+VFC,0000103379,2320,,Consumer Discretionary,VF Corporation,V F CORP  (VFC)  (CIK 0000103379),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+VIAB,,,,,Viacom,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+VNO,0000899689,6798,,Real Estate,Vornado Realty Trust,"VORNADO REALTY TRUST  (VNO, VNORP, VNO-PL, VNO-PM, VNO-PN, VNO-PO)  (CIK 0000899689)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+VNT,0001786842,3824,,Industrials,Vontier,Vontier Corp  (VNT)  (CIK 0001786842),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+WB,,,,,Wachovia Bank,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+WBA,0001618921,5912,,Consumer Discretionary,Walgreens Boots Alliance,"Walgreens Boots Alliance, Inc.  (WBA)  (CIK 0001618921)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+WBD,0001437107,4841,,Communication Services,Warner Bros. Discovery,"Warner Bros. Discovery, Inc.  (WBD)  (CIK 0001437107)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+WCG,,,,,WellCare,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+WFM,0000865436,5411,,Consumer Staples,Whole Foods Market,WHOLE FOODS MARKET INC  (CIK 0000865436),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+WFR,0000945436,3674,,Information Technology,MEMC Electronic Materials,MEMC ELECTRONIC MATERIALS INC  (CIK 0000945436),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+WHR,0000106640,3630,,Consumer Discretionary,Whirlpool Corporation,WHIRLPOOL CORP /DE/  (WHR)  (CIK 0000106640),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+WIN,,,,,Windstream Communications,,https://www.sec.gov/include/ticker.txt and EDGAR submissions,2026-12-04,no_matching_filing
+WLTW,0001140536,6411,,Financials,Willis Towers Watson,WILLIS TOWERS WATSON PLC  (WTW)  (CIK 0001140536),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+WPX,0001518832,1311,,Energy,WPX Energy,"WPX ENERGY, INC.  (CIK 0001518832)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+WU,0001365135,7389,,Industrials,Western Union,Western Union CO  (WU)  (CIK 0001365135),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+WYN,0001361658,7011,,Consumer Discretionary,Wyndham Worldwide,WYNDHAM WORLDWIDE CORP  (TNL)  (CIK 0001361658),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+X,0001163302,2911,,Energy,United States Steel,UNITED STATES STEEL CORP  (X)  (CIK 0001163302),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+XEC,0001168054,1311,,Energy,Cimarex Energy,CIMAREX ENERGY CO  (CIK 0001168054),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+XL,0000875159,6331,,Financials,XL Group,XL GROUP PLC  (CIK 0000875159),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+XLNX,0000743988,3674,,Information Technology,Xilinx,XILINX INC  (CIK 0000743988),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+XRAY,0000818479,3843,,Health Care,Dentsply Sirona,DENTSPLY SIRONA Inc.  (XRAY)  (CIK 0000818479),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+XRX,0001770450,3577,,Information Technology,Xerox,Xerox Holdings Corp  (XRX)  (CIK 0001770450),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+XTO,0000868809,1311,,Energy,XTO Energy,XTO ENERGY INC  (CIK 0000868809),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+YHOO,0001011006,7373,,Information Technology,Yahoo!,YAHOO INC  (CIK 0001011006),EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok
+ZION,0000109380,6021,,Financials,Zions Bancorporation,"ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/  (ZION, ZIONL, ZIONO, ZIONP)  (CIK 0000109380)",EDGAR full-text search 10-K SIC (efts.sec.gov); sector via src/universe/sic.py,2026-12-04,ok

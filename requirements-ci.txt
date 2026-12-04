@@ -1,0 +1,10 @@
+# Direct dependencies pinned for GitHub Actions. ta-lib is omitted; nothing in
+# the tests or the research path imports it. No secret or token is required.
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+lxml==6.2.1
+yfinance==1.8.0
+pytest==9.2.0

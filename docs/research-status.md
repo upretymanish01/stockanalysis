@@ -250,16 +250,83 @@ Same sector subset, point-in-time membership, 1 bp commission, 5 bp slippage. Ea
 
 The desk book lost money and lost to SPY. It lost less than XLK and the momentum book in this one down window. That is not evidence of an edge.
 
+## Full index, momentum variants, and the promotion gate (2026-12-04)
+
+This run uses the point-in-time membership table. Blank historical sectors were filled from EDGAR 10-K SIC codes (full-text search on efts.sec.gov, because www.sec.gov returned 403 here) through the map in `src/universe/sic.py`. That map is this project's, not official GICS. Of 360 historical tickers that had no Wikipedia sector, 310 received a label. 50 stayed blank (no unique filing match, or one search that returned HTTP 500). Those names remain in the membership file and are simply missing a sector, so sector-neutral ranking and residual momentum do not demean them inside a sector.
+
+Prices are Yahoo adjusted daily bars from 2016-01-04 through 2026-11-20 (2,738 sessions). 219 requested symbols came back with no usable close, including 217 names that had left the index and two current members, AES and TECH. On 2016-01-04 the reconstructed index had 498 members and 389 had a price that day. On 2026-11-20, 499 of 501 members had a price. The missing history is a real gap in the test, not a filter that was applied on purpose.
+
+Costs are 1 bp commission and 5 bp slippage. The book is $100,000. Each position is capped at 1% of 20-day dollar ADV and the other weights are not grossed back up. The cap bound zero times. On this book size the S&P names are liquid enough that the limit never changed a weight.
+
+The 12-1 baseline skips the most recent month, keeps a name only when the skipped return is positive and the close is above the 200-day average, and holds the top 20 at equal weight. Six variants were each run alone, not stacked:
+
+| variant | what changed |
+| --- | --- |
+| vol_scaled | same names, weight proportional to momentum over 63-day volatility |
+| residual | 12-1 return after a beta to SPY and then to the sector ETF |
+| regime_filter | baseline, but flat when SPY is below its 200-day average |
+| volume_confirm | baseline plus a rising 20-day OBV, an up/down volume ratio above 1, and volume at least 1.5 times the prior 20-day average |
+| high_52w | rank by closeness to the 252-day high, only if within 5% and above the 200-day average |
+| sector_neutral | 12-1 momentum minus the sector median |
+
+Seven books were looked at, counting the baseline. A variant replaces the default only if its mean Sharpe on non-overlapping 126-session folds before 2026-05-26 is higher than the baseline's, and its holdout total return and max drawdown are not worse. The holdout was not used to rank. Four variants beat the baseline walk-forward Sharpe. `volume_confirm` was the highest of those and its holdout loss and drawdown were both smaller than the baseline's, so it is now the default in `DEFAULT_VARIANT`. That is a choice among these rules. It is not a claim of an edge.
+
+Same window for every row below: 2017-01-31 through 2026-11-20, after the 252-session warmup. Starting capital $100,000.
+
+| strategy | CAGR | Sharpe | max DD | ending equity |
+| --- | ---: | ---: | ---: | ---: |
+| baseline 12-1 | 11.43% | 0.51 | -42.46% | $288,393 |
+| vol_scaled | 11.68% | 0.51 | -46.38% | $294,773 |
+| residual | 9.88% | 0.49 | -39.70% | $251,352 |
+| regime_filter | 2.27% | 0.22 | -41.00% | $124,566 |
+| volume_confirm | 9.65% | 0.61 | -34.62% | $246,355 |
+| high_52w | 7.66% | 0.52 | -25.37% | $205,894 |
+| sector_neutral | 12.79% | 0.56 | -42.47% | $324,640 |
+| SPY | 13.75% | 0.80 | -33.72% | $352,714 |
+| XLK | 21.08% | 0.87 | -33.56% | $649,860 |
+
+Every variant earned a lower CAGR and a lower Sharpe than SPY over that window. XLK beat all of them.
+
+Holdout, 2026-05-26 through 2026-11-20. These numbers were computed once, after the walk-forward ranking.
+
+| strategy | total return | CAGR | Sharpe | max DD |
+| --- | ---: | ---: | ---: | ---: |
+| baseline 12-1 | -33.74% | -56.39% | -1.03 | -42.46% |
+| vol_scaled | -36.17% | -59.54% | -0.92 | -46.38% |
+| residual | -32.70% | -54.99% | -1.19 | -39.07% |
+| regime_filter | -31.45% | -53.29% | -0.93 | -41.00% |
+| volume_confirm | -18.54% | -33.85% | -2.36 | -20.09% |
+| high_52w | -18.67% | -34.06% | -1.63 | -19.68% |
+| sector_neutral | -26.92% | -46.86% | -0.73 | -36.57% |
+| SPY | -7.63% | -14.79% | -0.95 | -11.46% |
+| XLK | -19.32% | -35.14% | -1.08 | -26.23% |
+
+`volume_confirm` lost less than the baseline and slightly less than XLK in total return. It lost to SPY. Its holdout Sharpe was worse than both benchmarks. Block-bootstrap 95% intervals (block length 21, 400 draws) for that holdout do not include a gain: CAGR from -56.3% to -1.0%, Sharpe from -4.40 to -0.01. The baseline holdout interval is wide enough to include a gain (CAGR -87.6% to +52.6%), which is what 125 sessions look like, and the point estimate is still a large loss.
+
+Pre-holdout bootstrap for `volume_confirm` (2,340 sessions): CAGR 12.3% with interval 0.3% to 24.3%, Sharpe 0.74 with interval 0.13 to 1.45. The deflated-Sharpe haircut for 7 trials puts the expected maximum annualized Sharpe under a zero-true-Sharpe null at 0.65. The selected pre-holdout Sharpe of 0.74 is 0.29 standard errors above that haircut. That is not a clearance of multiple testing, and the holdout then lost money.
+
+12-1 rank IC against the next 21-session open-to-open return, minus 12 bp: pre-holdout mean daily Spearman 0.009 (interval 0.00002 to 0.018, 2,360 days). Holdout -0.097 (interval -0.142 to -0.055, 104 days). The development IC is barely above zero. The holdout IC is negative and the interval stays negative.
+
+Price-only ridge and momentum were refit on the full index, purged walk-forward, same holdout date. The boosted tree was not refit. Ridge won validation IC at 21 and 42 days. Momentum won at 63. Holdout ICs were negative (-0.037, -0.049, -0.167). Top-1 precision on the holdout was 58.7% (104 days), 80.7% (83 days), and 16.1% (62 days). The 80.7% figure is the single highest-scored name each day, not a portfolio, and it sits next to a negative rank IC. It is not 90% precision and it is not evidence the book beats the market. The costed top-20 books above are the portfolio test, and they lost to SPY.
+
+Nothing in this run shows a real edge.
+
+## Charts, report, and Actions
+
+`python -m src.cli chart TSLA` writes a PNG: close or candles, 20/50/200-day averages, confirmed swing support and resistance, the 52-week high and low, volume with its 20-day average and OBV, and RSI(14). A history shorter than 200 bars omits the 200-day average and says so. If the latest daily close is blank and the session is still in progress, that bar is dropped. If a completed session's close is blank, it is filled from the official previous close.
+
+`python -m src.cli report` writes `reports/YYYY-MM-DD.md` with the SPY and XLK regime versus the 200-day average, the default momentum list, fundamental and trend buckets, and entry/stop levels. It does not send orders.
+
+GitHub Actions runs the tests on pull requests. A weekday job at 22:30 UTC builds the report and uploads it. Retraining runs only when someone starts the workflow by hand with the retrain input. Dependencies are pinned in `requirements-ci.txt`. The workflows request contents read, plus actions write so the artifact upload works. No secret is used.
+
 ## Not done
 
-- Scheduled retraining, a promotion gate, and rollback of a model artifact.
-- Point-in-time fundamentals and a historical membership list.
-- Confidence intervals, performance by regime, and liquidity caps beyond the
-  volume feature.
-- GitHub Actions, secret handling, and any broker or paper-trading connection.
-- Automatic real-money orders. Those are out of scope on purpose.
+- The boosted tree was not refit on the full index.
+- Fifty historical tickers still have no sector label.
+- The ADV cap did not bind at a $100,000 book, so it has not been shown to change results on a larger account.
+- No broker connection and no automatic real-money orders.
 
 ## Tests
 
-`python3 -m pytest tests/ -q` on this branch: 45 passed, 0 failed, 0 skipped.
+`python3 -m pytest -q` on this branch: 61 passed, 0 failed, 0 skipped.
 Synthetic tests do not show that the book makes money.

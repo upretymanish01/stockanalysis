@@ -42,6 +42,7 @@ def evaluate_horizon(
     test_days: int = 126,
     round_trip_cost_bps: float = 12.0,
     feature_columns: list[str] | None = None,
+    include_tree: bool = True,
 ) -> HorizonReport:
     """Fit on purged folds, freeze the choice, then score the holdout once."""
     columns = list(feature_columns or FEATURE_COLUMNS)
@@ -63,7 +64,7 @@ def evaluate_horizon(
         test = labeled[labeled["date"].isin(test_dates)]
         if len(train) < 50 or test.empty:
             continue
-        scores = _predict_all(train, test, columns)
+        scores = _predict_all(train, test, columns, include_tree=include_tree)
         fold_rows.append(_fold_metrics(test, scores))
         logistic_scores.append(scores[["date", "ticker", "fwd_net", "logistic_prob"]])
         collected.append(scores)
@@ -77,7 +78,11 @@ def evaluate_horizon(
     train_dates = pre_holdout_train_dates(dates, horizon, holdout_days)
     train = labeled[labeled["date"].isin(train_dates)]
     holdout_labeled = labeled[labeled["date"] >= cutoff]
-    holdout_scores = _predict_all(train, holdout_labeled, columns) if not holdout_labeled.empty else pd.DataFrame()
+    holdout_scores = (
+        _predict_all(train, holdout_labeled, columns, include_tree=include_tree)
+        if not holdout_labeled.empty
+        else pd.DataFrame()
+    )
     if not holdout_scores.empty:
         collected.append(holdout_scores)
     holdout = _score_block(holdout_scores, selected, threshold, round_trip_cost_bps) if not holdout_scores.empty else {}
@@ -89,6 +94,8 @@ def evaluate_horizon(
         "Holdout rows were not used to choose the model or the probability threshold.",
         "Precision is the share of recommendations with a positive net holding-period return, not the share of up days in a portfolio.",
     ]
+    if not include_tree:
+        notes.append("The boosted tree was not fit for this call.")
     report = HorizonReport(
         horizon=horizon,
         selected_model=selected,
@@ -100,7 +107,12 @@ def evaluate_horizon(
     return report
 
 
-def _predict_all(train: pd.DataFrame, test: pd.DataFrame, feature_columns: list[str] | None = None) -> pd.DataFrame:
+def _predict_all(
+    train: pd.DataFrame,
+    test: pd.DataFrame,
+    feature_columns: list[str] | None = None,
+    include_tree: bool = True,
+) -> pd.DataFrame:
     columns = [column for column in (feature_columns or FEATURE_COLUMNS) if column in train.columns]
     medians = train[columns].median()
     x_train = train[columns].fillna(medians)
@@ -108,7 +120,10 @@ def _predict_all(train: pd.DataFrame, test: pd.DataFrame, feature_columns: list[
     out = test[["date", "ticker", "fwd_net", "mom_252_21", "dist_sma_200"]].copy()
     out["momentum"] = test["mom_252_21"].to_numpy()
     out["ridge"] = _ridge_predict(x_train, train["fwd_net"], x_test)
-    out["boosted_tree"] = _tree_predict(x_train, train["fwd_net"], x_test)
+    if include_tree:
+        out["boosted_tree"] = _tree_predict(x_train, train["fwd_net"], x_test)
+    else:
+        out["boosted_tree"] = np.nan
     out["logistic_prob"] = _logistic_predict(x_train, train["fwd_net"] > 0, x_test)
     return out
 

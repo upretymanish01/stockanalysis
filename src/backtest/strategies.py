@@ -335,6 +335,41 @@ class Cash:
         return pd.Series(dtype=float)
 
 
+class WeightBookStrategy:
+    """Trade a precomputed weight table. Dates that are absent stay in cash.
+
+    The table is the signal. Weights are not recomputed from later prices.
+    A weight above the liquidity cap should already have been reduced by the
+    caller; this strategy does not raise weights back to 100%.
+    """
+
+    warmup = 0
+
+    def __init__(self, weights: pd.DataFrame, name: str = "weightbook"):
+        book = weights.copy()
+        if book.empty:
+            book = pd.DataFrame(columns=["date", "ticker", "weight"])
+        book["date"] = pd.to_datetime(book["date"]).dt.normalize()
+        self.book = book
+        self.name = name
+        self.params = {"rows": int(len(book))}
+
+    def target_weights(self, as_of: pd.Timestamp, history: PricePanel) -> pd.Series:
+        stamp = pd.Timestamp(as_of).normalize()
+        day = self.book[self.book["date"] == stamp]
+        if day.empty:
+            return pd.Series(dtype=float)
+        day = day[day["ticker"].isin(history.closes.columns)]
+        weights = pd.Series(day["weight"].to_numpy(dtype=float), index=day["ticker"].astype(str))
+        weights = weights[weights > 0]
+        if weights.empty:
+            return pd.Series(dtype=float)
+        total = float(weights.sum())
+        if total > 1.0:
+            weights = weights / total
+        return weights
+
+
 class MomentumStrategy:
     """Rank a universe by skipped momentum and keep names in an uptrend."""
 

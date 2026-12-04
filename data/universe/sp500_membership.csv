@@ -433,7 +433,7 @@ IR,IR,Ingersoll Rand,Industrials,0001699150,2020-03-03,,True,https://en.wikipedi
 IRM,IRM,Iron Mountain,Real Estate,0001020569,2009-01-06,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 ISRG,ISRG,Intuitive Surgical,Health Care,0001035267,2008-06-02,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 IT,IT,Gartner,Information Technology,0000749251,2017-04-05,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
-ITT |,ITT |,,,,,2011-10-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+ITT,ITT,,,,,2011-10-30,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 ITW,ITW,Illinois Tool Works,Industrials,0000049826,1986-02-28,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 IVZ,IVZ,Invesco,Financials,0000914208,2008-08-21,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 J,J,Jacobs Solutions,Industrials,0000052988,2007-10-26,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
@@ -441,7 +441,7 @@ JBHT,JBHT,J.B. Hunt,Industrials,0000728535,2015-07-01,,True,https://en.wikipedia
 JBL,JBL,Jabil,Information Technology,0000898293,,2014-11-04,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 JBL,JBL,Jabil,Information Technology,0000898293,2023-12-18,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 JCI,JCI,Johnson Controls,Industrials,0000833444,2010-08-27,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
-JCP |,JCP |,,,,,2013-12-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
+JCP,JCP,,,,,2013-12-01,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 JDSU,JDSU,,,,2000-07-27,2013-12-22,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 JEF,JEF,,,,,2019-09-25,False,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
 JKHY,JKHY,Jack Henry & Associates,Financials,0000779152,2018-11-13,,True,https://en.wikipedia.org/wiki/List_of_S%26P_500_companies | https://en.wikipedia.org/wiki/Historical_components_of_the_S%26P_500,2026-11-30
