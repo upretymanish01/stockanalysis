@@ -19,6 +19,8 @@ data/*
 !data/universe/
 !data/universe/**
 output/
+reports/*
+!reports/.gitkeep
 logs/
 *.csv
 !data/universe/*.csv

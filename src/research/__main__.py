@@ -40,7 +40,24 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="Test the published breakout rule on the point-in-time sector subset",
     )
+    parser.add_argument(
+        "--full-index",
+        action="store_true",
+        help="Momentum variants on the full point-in-time S&P 500, with the promotion gate",
+    )
     args = parser.parse_args(argv)
+    if args.full_index:
+        from pathlib import Path
+
+        from .full_index_run import run_saved_study
+
+        report = run_saved_study(args.start, args.end, holdout_days=args.holdout_days)
+        payload = json.dumps(_jsonable(report), indent=2, default=str)
+        destination = Path("output")
+        destination.mkdir(exist_ok=True)
+        (destination / "full_index_report.json").write_text(payload)
+        print(payload)
+        return 0
     if args.desk_signal:
         from .desk_study import run_desk_study
         report = run_desk_study(args.start, args.end, holdout_days=args.holdout_days)

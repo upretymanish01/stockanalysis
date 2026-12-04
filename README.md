@@ -41,6 +41,15 @@ stockanalysis/
 └── output/                  # generated reports (gitignored)
 ```
 
+## Charts and the daily report
+
+```bash
+python -m src.cli chart TSLA
+python -m src.cli report --output reports
+```
+
+The chart is a PNG with the close, moving averages, swing support and resistance, the 52-week range, volume, OBV, and RSI. The report is markdown in `reports/` and does not send orders. Results and what the latest test did and did not show are in `docs/research-status.md`.
+
 ## Analytics — Retrieve & Show Data (Multi-Period)
 `src/analytics.py` captures price data once, then lets you compare returns across short and long periods easily.
 

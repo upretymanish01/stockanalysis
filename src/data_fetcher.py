@@ -2,6 +2,7 @@
 
 import logging
 
+import numpy as np
 import yfinance as yf
 import pandas as pd
 from typing import Optional
@@ -64,7 +65,66 @@ def fetch_price_history(
             interval,
         )
         return pd.DataFrame() if df is None else df
-    return df
+    if interval != "1d" or "Close" not in df.columns:
+        return df
+    close = pd.to_numeric(df["Close"], errors="coerce")
+    official = None
+    if not np.isfinite(close.to_numpy(dtype=float)).all():
+        official = _official_previous_close(stock)
+    return finalize_daily_bars(df, official_close=official)
+
+
+def finalize_daily_bars(
+    df: pd.DataFrame,
+    official_close: float | None = None,
+    now: pd.Timestamp | None = None,
+) -> pd.DataFrame:
+    """Drop partial sessions. Fill a completed session's blank close from the official print.
+
+    A bar dated on the calendar day of `now` whose Close is blank is an
+    unfinished session and is dropped. A bar dated before that day with a
+    blank Close is filled from `official_close` when that value is finite.
+    Any other blank Close is dropped.
+    """
+    if df is None or df.empty or "Close" not in df.columns:
+        return df
+    out = df.copy()
+    close = pd.to_numeric(out["Close"], errors="coerce")
+    stamp = pd.Timestamp(now) if now is not None else pd.Timestamp.now(tz="America/New_York")
+    if stamp.tzinfo is not None:
+        stamp = stamp.tz_convert("America/New_York")
+    today = pd.Timestamp(stamp.normalize().tz_localize(None))
+    index = pd.to_datetime(out.index)
+    if getattr(index, "tz", None) is not None:
+        index = index.tz_convert("America/New_York").tz_localize(None)
+    out.index = index
+    dates = index.normalize()
+    values = np.array(close.to_numpy(dtype=float), dtype=float, copy=True)
+    missing = ~np.isfinite(values)
+    if official_close is not None and np.isfinite(official_close) and missing.any():
+        completed = missing & (dates < today)
+        if completed.any():
+            last = int(np.flatnonzero(completed)[-1])
+            values[last] = float(official_close)
+            missing = ~np.isfinite(values)
+    out["Close"] = values
+    return out.loc[~missing].copy()
+
+
+def _official_previous_close(stock) -> float | None:
+    info = getattr(stock, "fast_info", None)
+    if info is None:
+        return None
+    try:
+        raw = info.get("previousClose") if hasattr(info, "get") else None
+    except Exception:
+        logger.warning("official close lookup failed")
+        return None
+    try:
+        value = float(raw)
+    except (TypeError, ValueError):
+        return None
+    return value if np.isfinite(value) else None
 
 
 def fetch_info(ticker: str) -> dict:
