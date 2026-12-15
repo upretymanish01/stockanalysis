@@ -77,14 +77,14 @@ def batch_history(tickers: list[str], start: str, end: str) -> dict[str, pd.Data
             continue
         for ticker in group:
             frame = _extract(raw, ticker, len(group) == 1)
-        if frame is None or frame.empty:
-            continue
-        cleaned = finalize_daily_bars(frame)
-        if cleaned is None or cleaned.empty or "Close" not in cleaned.columns:
-            continue
-        if not pd.to_numeric(cleaned["Close"], errors="coerce").notna().any():
-            continue
-        frames[ticker] = cleaned
+            if frame is None or frame.empty:
+                continue
+            cleaned = finalize_daily_bars(frame)
+            if cleaned is None or cleaned.empty or "Close" not in cleaned.columns:
+                continue
+            if not pd.to_numeric(cleaned["Close"], errors="coerce").notna().any():
+                continue
+            frames[ticker] = cleaned
         time.sleep(0.2)
     return frames
 
